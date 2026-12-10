@@ -1,0 +1,17 @@
+TAX INVOICE
+Supplier       : Hirakud Castings
+Supplier GSTIN : 21EDLFR1407D1Z8
+Invoice No     : HC/2026/5608
+Invoice Date   : 2026-12-02
+PO Reference   : PO-2026-1155
+Bill To        : Kalinga Components Pvt Ltd (fictional)
+
+SKU          | Description                  |    Qty |      Rate |  GST |      Amount
+CST-HSG      | Pump housing casting         |     12 |   2240.00 |   18% |    26880.00
+
+Sub-total      : 26880.00
+GST            : 4838.40
+TOTAL (INR)    : 31718.40
+
+Remit to       : A/c 06756919335056  IFSC TEST0392057
+Terms          : Net 30 days

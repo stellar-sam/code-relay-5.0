@@ -1,0 +1,17 @@
+TAX INVOICE
+Supplier       : Barabati Plastics
+Supplier GSTIN : 21FCWEZ1185E1Z7
+Invoice No     : BP/2026/3423
+Invoice Date   : 2026-12-02
+PO Reference   : PO-2026-1148
+Bill To        : Kalinga Components Pvt Ltd (fictional)
+
+SKU          | Description                  |    Qty |      Rate |  GST |      Amount
+HDPE-GR      | HDPE granules (kg)           |    400 |    112.00 |   18% |    44800.00
+
+Sub-total      : 44800.00
+GST            : 8064.00
+TOTAL (INR)    : 52864.00
+
+Remit to       : A/c 20198603954762  IFSC TEST0158413
+Terms          : Net 45 days

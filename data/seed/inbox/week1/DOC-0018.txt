@@ -1,0 +1,17 @@
+TAX INVOICE
+Supplier       : Deomali Rubber Works
+Supplier GSTIN : 21WXMMJ1333F1Z6
+Invoice No     : DR/2026/8132
+Invoice Date   : 2026-12-02
+PO Reference   : PO-2026-1158
+Bill To        : Kalinga Components Pvt Ltd (fictional)
+
+SKU          | Description                  |    Qty |      Rate |  GST |      Amount
+GSK-RBR      | Rubber gasket                |    500 |     24.20 |   18% |    12100.00
+
+Sub-total      : 12100.00
+GST            : 2178.00
+TOTAL (INR)    : 14278.00
+
+Remit to       : A/c 52755828235741  IFSC TEST0854645
+Terms          : Net 45 days

@@ -1,0 +1,17 @@
+TAX INVOICE
+Supplier       : Simlipal Timber Works
+Supplier GSTIN : 21PFVUS1370G1Z4
+Invoice No     : ST/2026/7038
+Invoice Date   : 2026-12-10
+PO Reference   : PO-2026-1167
+Bill To        : Kalinga Components Pvt Ltd (fictional)
+
+SKU          | Description                  |    Qty |      Rate |  GST |      Amount
+PLT-WD       | Wooden pallet                |     12 |    640.00 |   12% |     7680.00
+
+Sub-total      : 7680.00
+GST            : 921.60
+TOTAL (INR)    : 8601.60
+
+Remit to       : A/c 98403297923207  IFSC TEST0337232
+Terms          : Net 15 days

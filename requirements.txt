@@ -1,0 +1,4 @@
+mcp>=2.3
+rich>=13
+trueforge-sdk>=0.188
+pytest>=8

@@ -1,0 +1,17 @@
+TAX INVOICE
+Supplier       : Daya Industrial Supplies
+Supplier GSTIN : 21SJQDU1148F1Z4
+Invoice No     : DI/2026/7742
+Invoice Date   : 2026-12-09
+PO Reference   : PO-2026-1165
+Bill To        : Kalinga Components Pvt Ltd (fictional)
+
+SKU          | Description                  |    Qty |      Rate |  GST |      Amount
+GLV-NIT      | Nitrile gloves (pair)        |     80 |     18.00 |   12% |     1440.00
+
+Sub-total      : 1440.00
+GST            : 172.80
+TOTAL (INR)    : 1612.80
+
+Remit to       : A/c 06135895254814  IFSC TEST0819287
+Terms          : Net 30 days

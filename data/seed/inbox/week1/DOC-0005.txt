@@ -1,0 +1,17 @@
+TAX INVOICE
+Supplier       : Utkal Electricals
+Supplier GSTIN : 21BJAZM1111G1Z0
+Invoice No     : UE/2026/4184
+Invoice Date   : 2026-12-01
+PO Reference   : PO-2026-1145
+Bill To        : Kalinga Components Pvt Ltd (fictional)
+
+SKU          | Description                  |    Qty |      Rate |  GST |      Amount
+MCB-32A      | MCB 32A                      |     20 |    310.00 |   18% |     6200.00
+
+Sub-total      : 6200.00
+GST            : 1116.00
+TOTAL (INR)    : 7316.00
+
+Remit to       : A/c 86569070293137  IFSC TEST0461110
+Terms          : Net 30 days

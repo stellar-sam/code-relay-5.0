@@ -1,0 +1,18 @@
+TAX INVOICE
+Supplier       : Utkal Electricals
+Supplier GSTIN : 21BJAZM1111G1Z0
+Invoice No     : V04/2026/17729-A
+Invoice Date   : 2026-11-04
+PO Reference   : PO-2026-1030
+Bill To        : Kalinga Components Pvt Ltd (fictional)
+
+SKU          | Description                  |    Qty |      Rate |  GST |      Amount
+CBL-4SQ      | Copper cable 4 sq mm (m)     |     40 |     58.00 |   18% |     2320.00
+MCB-32A      | MCB 32A                      |     10 |    310.00 |   18% |     3100.00
+
+Sub-total      : 5420.00
+GST            : 975.60
+TOTAL (INR)    : 6395.60
+
+Remit to       : A/c 86569070293137  IFSC TEST0461110
+Terms          : Net 30 days

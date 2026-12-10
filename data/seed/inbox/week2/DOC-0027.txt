@@ -1,0 +1,18 @@
+TAX INVOICE
+Supplier       : Kharavela Tools
+Supplier GSTIN : 21LRJKR1259G1Z2
+Invoice No     : KT/2026/9441
+Invoice Date   : 2026-12-11
+PO Reference   : PO-2026-1166
+Bill To        : Kalinga Components Pvt Ltd (fictional)
+
+SKU          | Description                  |    Qty |      Rate |  GST |      Amount
+GRD-DSC      | Grinding disc 4in            |     40 |     38.00 |   18% |     1520.00
+DRL-10       | HSS drill bit 10mm           |     40 |    145.00 |   18% |     5800.00
+
+Sub-total      : 7320.00
+GST            : 1317.60
+TOTAL (INR)    : 8637.60
+
+Remit to       : A/c 16827521748885  IFSC TEST0166174
+Terms          : Net 30 days

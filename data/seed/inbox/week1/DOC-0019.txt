@@ -1,0 +1,18 @@
+TAX INVOICE
+Supplier       : Mahanadi Steel Traders
+Supplier GSTIN : 21VJZMY1000A1Z7
+Invoice No     : MS/2026/2793
+Invoice Date   : 2026-12-02
+PO Reference   : PO-2026-1159
+Bill To        : Kalinga Components Pvt Ltd (fictional)
+
+SKU          | Description                  |    Qty |      Rate |  GST |      Amount
+STL-ROD-12   | Steel rod 12mm (kg)          |    400 |     68.50 |   18% |    27400.00
+STL-PLT-6    | MS plate 6mm (kg)            |    250 |     74.00 |   18% |    18500.00
+
+Sub-total      : 45900.00
+GST            : 8262.00
+TOTAL (INR)    : 54162.00
+
+Remit to       : A/c 30215736819303  IFSC TEST0527977
+Terms          : Net 15 days

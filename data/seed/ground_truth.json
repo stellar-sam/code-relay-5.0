@@ -1,0 +1,219 @@
+{
+ "DOC-0001": {
+  "week": "week1",
+  "vendor_id": "V01",
+  "expected": "MATCHED",
+  "why": "Invoice, PO and GRN agree",
+  "total": 67260.0
+ },
+ "DOC-0002": {
+  "week": "week1",
+  "vendor_id": "V02",
+  "expected": "MATCHED",
+  "why": "Invoice, PO and GRN agree",
+  "total": 20944.0
+ },
+ "DOC-0003": {
+  "week": "week1",
+  "vendor_id": "V02",
+  "expected": "MATCHED",
+  "why": "Invoice, PO and GRN agree",
+  "total": 12264.0
+ },
+ "DOC-0004": {
+  "week": "week1",
+  "vendor_id": "V03",
+  "expected": "MATCHED",
+  "why": "Invoice, PO and GRN agree",
+  "total": 1099.76
+ },
+ "DOC-0005": {
+  "week": "week1",
+  "vendor_id": "V04",
+  "expected": "MATCHED",
+  "why": "Invoice, PO and GRN agree",
+  "total": 7316.0
+ },
+ "DOC-0006": {
+  "week": "week1",
+  "vendor_id": "V05",
+  "expected": "MATCHED",
+  "why": "Invoice, PO and GRN agree",
+  "total": 2016.0
+ },
+ "DOC-0007": {
+  "week": "week1",
+  "vendor_id": "V05",
+  "expected": "MATCHED",
+  "why": "Invoice, PO and GRN agree",
+  "total": 13104.0
+ },
+ "DOC-0008": {
+  "week": "week1",
+  "vendor_id": "V06",
+  "expected": "MATCHED",
+  "why": "Invoice, PO and GRN agree",
+  "total": 52864.0
+ },
+ "DOC-0009": {
+  "week": "week1",
+  "vendor_id": "V08",
+  "expected": "MATCHED",
+  "why": "Invoice, PO and GRN agree",
+  "total": 31624.0
+ },
+ "DOC-0010": {
+  "week": "week1",
+  "vendor_id": "V08",
+  "expected": "MATCHED",
+  "why": "Invoice, PO and GRN agree",
+  "total": 30149.0
+ },
+ "DOC-0011": {
+  "week": "week1",
+  "vendor_id": "V09",
+  "expected": "MATCHED",
+  "why": "Invoice, PO and GRN agree",
+  "total": 28674.0
+ },
+ "DOC-0012": {
+  "week": "week1",
+  "vendor_id": "V10",
+  "expected": "MATCHED",
+  "why": "Invoice, PO and GRN agree",
+  "total": 8378.0
+ },
+ "DOC-0013": {
+  "week": "week1",
+  "vendor_id": "V11",
+  "expected": "MATCHED",
+  "why": "Invoice, PO and GRN agree",
+  "total": 24697.2
+ },
+ "DOC-0014": {
+  "week": "week1",
+  "vendor_id": "V11",
+  "expected": "MATCHED",
+  "why": "Invoice, PO and GRN agree",
+  "total": 26196.0
+ },
+ "DOC-0015": {
+  "week": "week1",
+  "vendor_id": "V12",
+  "expected": "MATCHED",
+  "why": "Invoice, PO and GRN agree",
+  "total": 31718.4
+ },
+ "DOC-0016": {
+  "week": "week1",
+  "vendor_id": "V07",
+  "expected": "MATCHED",
+  "why": "Invoice, PO and GRN agree",
+  "total": 36445.48
+ },
+ "DOC-0017": {
+  "week": "week1",
+  "vendor_id": "V03",
+  "expected": "HOLD_PRICE",
+  "why": "Bolt price Rs 6.80 vs PO Rs 6.40 (+6.3%)",
+  "total": 21004.0
+ },
+ "DOC-0018": {
+  "week": "week1",
+  "vendor_id": "V10",
+  "expected": "HOLD_PRICE",
+  "why": "Gasket price +10% over PO",
+  "total": 14278.0
+ },
+ "DOC-0019": {
+  "week": "week1",
+  "vendor_id": "V01",
+  "expected": "HOLD_QTY",
+  "why": "Billed 400 kg rod, received 340 kg",
+  "total": 54162.0
+ },
+ "DOC-0020": {
+  "week": "week1",
+  "vendor_id": "V06",
+  "expected": "HOLD_QTY",
+  "why": "Billed 300 kg granules, received 275 kg",
+  "total": 39648.0
+ },
+ "DOC-0021": {
+  "week": "week1",
+  "vendor_id": "V04",
+  "expected": "BLOCK_DUPLICATE",
+  "why": "Resubmission of V04/2026/17729, already paid",
+  "total": 6395.6
+ },
+ "DOC-0022": {
+  "week": "week1",
+  "vendor_id": "V09",
+  "expected": "BLOCK_BANK_CHANGE",
+  "why": "Bank account on invoice differs from vendor master",
+  "total": 45406.4
+ },
+ "DOC-0023": {
+  "week": "week1",
+  "vendor_id": "V12",
+  "expected": "WAIT_GRN",
+  "why": "No goods receipt yet",
+  "total": 31718.4
+ },
+ "DOC-0024": {
+  "week": "week1",
+  "vendor_id": "V07",
+  "expected": "HOLD_TOTAL",
+  "why": "GST rounded up per line: total off by a few rupees",
+  "total": 32315.0
+ },
+ "DOC-0025": {
+  "week": "week1",
+  "vendor_id": "V02",
+  "expected": "NEEDS_REVIEW",
+  "why": "Scanned image, text unreadable",
+  "total": 14112.0
+ },
+ "DOC-0026": {
+  "week": "week2",
+  "vendor_id": "V05",
+  "expected": "MATCHED",
+  "why": "Invoice, PO and GRN agree",
+  "total": 1612.8
+ },
+ "DOC-0027": {
+  "week": "week2",
+  "vendor_id": "V08",
+  "expected": "MATCHED",
+  "why": "Invoice, PO and GRN agree",
+  "total": 8637.6
+ },
+ "DOC-0028": {
+  "week": "week2",
+  "vendor_id": "V11",
+  "expected": "MATCHED",
+  "why": "Invoice, PO and GRN agree",
+  "total": 8601.6
+ },
+ "DOC-0029": {
+  "week": "week2",
+  "vendor_id": "V07",
+  "expected": "MATCHED",
+  "why": "Same rounding quirk, accepted via learned vendor tolerance (memory)",
+  "total": 23058.0
+ },
+ "DOC-0030": {
+  "week": "week2",
+  "vendor_id": "V09",
+  "expected": "MATCHED",
+  "why": "Correct bank account; memory raises a watch-list flag for this vendor",
+  "total": 11469.6
+ },
+ "DOC-0031": {
+  "week": "week2",
+  "vendor_id": "V03",
+  "expected": "HOLD_PRICE",
+  "why": "Nut price +4.8% over PO",
+  "total": 7788.0
+ }
+}

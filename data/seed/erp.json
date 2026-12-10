@@ -1,0 +1,7099 @@
+{
+ "company": "Kalinga Components Pvt Ltd (fictional)",
+ "policy": {
+  "price_tolerance_pct": 2.0,
+  "total_tolerance_inr": 0.5,
+  "duplicate_window_days": 120,
+  "batch_limit_inr": 2500000,
+  "approver_role": "Finance Controller"
+ },
+ "vendors": [
+  {
+   "vendor_id": "V01",
+   "name": "Mahanadi Steel Traders",
+   "gstin": "21VJZMY1000A1Z7",
+   "bank_account": "30215736819303",
+   "ifsc": "TEST0527977",
+   "phone_on_file": "+91-674-2293058",
+   "email": "accounts@mahanadi.example",
+   "payment_terms_days": 15,
+   "catalog": [
+    {
+     "sku": "STL-ROD-12",
+     "desc": "Steel rod 12mm (kg)",
+     "unit_price": 68.5,
+     "gst_pct": 18
+    },
+    {
+     "sku": "STL-PLT-6",
+     "desc": "MS plate 6mm (kg)",
+     "unit_price": 74.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "vendor_id": "V02",
+   "name": "Konark Packaging Co",
+   "gstin": "21NFCEV1037H1Z2",
+   "bank_account": "20033224538323",
+   "ifsc": "TEST0501838",
+   "phone_on_file": "+91-674-2313302",
+   "email": "accounts@konark.example",
+   "payment_terms_days": 15,
+   "catalog": [
+    {
+     "sku": "BOX-CRT-L",
+     "desc": "Corrugated carton L",
+     "unit_price": 42.0,
+     "gst_pct": 12
+    },
+    {
+     "sku": "BOX-CRT-M",
+     "desc": "Corrugated carton M",
+     "unit_price": 31.0,
+     "gst_pct": 12
+    }
+   ]
+  },
+  {
+   "vendor_id": "V03",
+   "name": "Chilika Fasteners",
+   "gstin": "21MPFEJ1074B1Z5",
+   "bank_account": "49909514547527",
+   "ifsc": "TEST0595492",
+   "phone_on_file": "+91-674-2738899",
+   "email": "accounts@chilika.example",
+   "payment_terms_days": 15,
+   "catalog": [
+    {
+     "sku": "BLT-M10",
+     "desc": "Hex bolt M10",
+     "unit_price": 6.4,
+     "gst_pct": 18
+    },
+    {
+     "sku": "NUT-M10",
+     "desc": "Hex nut M10",
+     "unit_price": 2.1,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "vendor_id": "V04",
+   "name": "Utkal Electricals",
+   "gstin": "21BJAZM1111G1Z0",
+   "bank_account": "86569070293137",
+   "ifsc": "TEST0461110",
+   "phone_on_file": "+91-674-2537391",
+   "email": "accounts@utkal.example",
+   "payment_terms_days": 30,
+   "catalog": [
+    {
+     "sku": "CBL-4SQ",
+     "desc": "Copper cable 4 sq mm (m)",
+     "unit_price": 58.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "MCB-32A",
+     "desc": "MCB 32A",
+     "unit_price": 310.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "vendor_id": "V05",
+   "name": "Daya Industrial Supplies",
+   "gstin": "21SJQDU1148F1Z4",
+   "bank_account": "06135895254814",
+   "ifsc": "TEST0819287",
+   "phone_on_file": "+91-674-2332188",
+   "email": "accounts@daya.example",
+   "payment_terms_days": 30,
+   "catalog": [
+    {
+     "sku": "GLV-NIT",
+     "desc": "Nitrile gloves (pair)",
+     "unit_price": 18.0,
+     "gst_pct": 12
+    },
+    {
+     "sku": "MSK-N95",
+     "desc": "N95 mask",
+     "unit_price": 45.0,
+     "gst_pct": 12
+    }
+   ]
+  },
+  {
+   "vendor_id": "V06",
+   "name": "Barabati Plastics",
+   "gstin": "21FCWEZ1185E1Z7",
+   "bank_account": "20198603954762",
+   "ifsc": "TEST0158413",
+   "phone_on_file": "+91-674-2960568",
+   "email": "accounts@barabati.example",
+   "payment_terms_days": 45,
+   "catalog": [
+    {
+     "sku": "HDPE-GR",
+     "desc": "HDPE granules (kg)",
+     "unit_price": 112.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "PVC-PIPE",
+     "desc": "PVC pipe 2in (m)",
+     "unit_price": 96.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "vendor_id": "V07",
+   "name": "Puri Paints & Coatings",
+   "gstin": "21BRLGE1222C1Z6",
+   "bank_account": "12652064279287",
+   "ifsc": "TEST0611871",
+   "phone_on_file": "+91-674-2722300",
+   "email": "accounts@puri.example",
+   "payment_terms_days": 45,
+   "catalog": [
+    {
+     "sku": "PNT-EPX",
+     "desc": "Epoxy primer (L)",
+     "unit_price": 389.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "PNT-PU",
+     "desc": "PU topcoat (L)",
+     "unit_price": 455.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "THN-01",
+     "desc": "Thinner (L)",
+     "unit_price": 133.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "vendor_id": "V08",
+   "name": "Kharavela Tools",
+   "gstin": "21LRJKR1259G1Z2",
+   "bank_account": "16827521748885",
+   "ifsc": "TEST0166174",
+   "phone_on_file": "+91-674-2824204",
+   "email": "accounts@kharavela.example",
+   "payment_terms_days": 30,
+   "catalog": [
+    {
+     "sku": "DRL-10",
+     "desc": "HSS drill bit 10mm",
+     "unit_price": 145.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "GRD-DSC",
+     "desc": "Grinding disc 4in",
+     "unit_price": 38.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "vendor_id": "V09",
+   "name": "Lingaraj Bearings",
+   "gstin": "21YUXBK1296F1Z8",
+   "bank_account": "47445290784547",
+   "ifsc": "TEST0402856",
+   "phone_on_file": "+91-674-2856350",
+   "email": "accounts@lingaraj.example",
+   "payment_terms_days": 45,
+   "catalog": [
+    {
+     "sku": "BRG-6204",
+     "desc": "Ball bearing 6204",
+     "unit_price": 162.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "BRG-6305",
+     "desc": "Ball bearing 6305",
+     "unit_price": 238.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "vendor_id": "V10",
+   "name": "Deomali Rubber Works",
+   "gstin": "21WXMMJ1333F1Z6",
+   "bank_account": "52755828235741",
+   "ifsc": "TEST0854645",
+   "phone_on_file": "+91-674-2703445",
+   "email": "accounts@deomali.example",
+   "payment_terms_days": 45,
+   "catalog": [
+    {
+     "sku": "GSK-RBR",
+     "desc": "Rubber gasket",
+     "unit_price": 22.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "ORG-50",
+     "desc": "O-ring 50mm",
+     "unit_price": 9.5,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "vendor_id": "V11",
+   "name": "Simlipal Timber Works",
+   "gstin": "21PFVUS1370G1Z4",
+   "bank_account": "98403297923207",
+   "ifsc": "TEST0337232",
+   "phone_on_file": "+91-674-2173796",
+   "email": "accounts@simlipal.example",
+   "payment_terms_days": 15,
+   "catalog": [
+    {
+     "sku": "PLT-WD",
+     "desc": "Wooden pallet",
+     "unit_price": 640.0,
+     "gst_pct": 12
+    },
+    {
+     "sku": "PLY-18",
+     "desc": "Plywood 18mm (sheet)",
+     "unit_price": 1850.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "vendor_id": "V12",
+   "name": "Hirakud Castings",
+   "gstin": "21EDLFR1407D1Z8",
+   "bank_account": "06756919335056",
+   "ifsc": "TEST0392057",
+   "phone_on_file": "+91-674-2897428",
+   "email": "accounts@hirakud.example",
+   "payment_terms_days": 30,
+   "catalog": [
+    {
+     "sku": "CST-HSG",
+     "desc": "Pump housing casting",
+     "unit_price": 2240.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "CST-IMP",
+     "desc": "Impeller casting",
+     "unit_price": 1380.0,
+     "gst_pct": 18
+    }
+   ]
+  }
+ ],
+ "purchase_orders": [
+  {
+   "po_number": "PO-2026-1001",
+   "vendor_id": "V02",
+   "date": "2026-05-22",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "BOX-CRT-L",
+     "desc": "Corrugated carton L",
+     "qty": 40,
+     "unit_price": 42.0,
+     "gst_pct": 12
+    },
+    {
+     "sku": "BOX-CRT-M",
+     "desc": "Corrugated carton M",
+     "qty": 100,
+     "unit_price": 31.0,
+     "gst_pct": 12
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1002",
+   "vendor_id": "V08",
+   "date": "2026-10-09",
+   "requester": "Maintenance",
+   "lines": [
+    {
+     "sku": "GRD-DSC",
+     "desc": "Grinding disc 4in",
+     "qty": 400,
+     "unit_price": 38.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1003",
+   "vendor_id": "V02",
+   "date": "2026-08-23",
+   "requester": "Dispatch",
+   "lines": [
+    {
+     "sku": "BOX-CRT-M",
+     "desc": "Corrugated carton M",
+     "qty": 200,
+     "unit_price": 31.0,
+     "gst_pct": 12
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1004",
+   "vendor_id": "V07",
+   "date": "2026-10-05",
+   "requester": "Production",
+   "lines": [
+    {
+     "sku": "THN-01",
+     "desc": "Thinner (L)",
+     "qty": 400,
+     "unit_price": 133.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "PNT-PU",
+     "desc": "PU topcoat (L)",
+     "qty": 10,
+     "unit_price": 455.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "PNT-EPX",
+     "desc": "Epoxy primer (L)",
+     "qty": 12,
+     "unit_price": 389.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1005",
+   "vendor_id": "V01",
+   "date": "2026-10-14",
+   "requester": "Dispatch",
+   "lines": [
+    {
+     "sku": "STL-ROD-12",
+     "desc": "Steel rod 12mm (kg)",
+     "qty": 20,
+     "unit_price": 68.5,
+     "gst_pct": 18
+    },
+    {
+     "sku": "STL-PLT-6",
+     "desc": "MS plate 6mm (kg)",
+     "qty": 50,
+     "unit_price": 74.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1006",
+   "vendor_id": "V08",
+   "date": "2026-11-05",
+   "requester": "Maintenance",
+   "lines": [
+    {
+     "sku": "GRD-DSC",
+     "desc": "Grinding disc 4in",
+     "qty": 100,
+     "unit_price": 38.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1007",
+   "vendor_id": "V09",
+   "date": "2026-06-02",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "BRG-6204",
+     "desc": "Ball bearing 6204",
+     "qty": 50,
+     "unit_price": 162.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1008",
+   "vendor_id": "V06",
+   "date": "2026-08-14",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "HDPE-GR",
+     "desc": "HDPE granules (kg)",
+     "qty": 20,
+     "unit_price": 112.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1009",
+   "vendor_id": "V07",
+   "date": "2026-07-28",
+   "requester": "Maintenance",
+   "lines": [
+    {
+     "sku": "THN-01",
+     "desc": "Thinner (L)",
+     "qty": 400,
+     "unit_price": 133.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "PNT-PU",
+     "desc": "PU topcoat (L)",
+     "qty": 12,
+     "unit_price": 455.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "PNT-EPX",
+     "desc": "Epoxy primer (L)",
+     "qty": 25,
+     "unit_price": 389.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1010",
+   "vendor_id": "V07",
+   "date": "2026-06-18",
+   "requester": "Maintenance",
+   "lines": [
+    {
+     "sku": "THN-01",
+     "desc": "Thinner (L)",
+     "qty": 100,
+     "unit_price": 133.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "PNT-PU",
+     "desc": "PU topcoat (L)",
+     "qty": 6,
+     "unit_price": 455.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1011",
+   "vendor_id": "V10",
+   "date": "2026-06-29",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "GSK-RBR",
+     "desc": "Rubber gasket",
+     "qty": 80,
+     "unit_price": 22.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1012",
+   "vendor_id": "V02",
+   "date": "2026-10-14",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "BOX-CRT-L",
+     "desc": "Corrugated carton L",
+     "qty": 50,
+     "unit_price": 42.0,
+     "gst_pct": 12
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1013",
+   "vendor_id": "V03",
+   "date": "2026-10-28",
+   "requester": "Dispatch",
+   "lines": [
+    {
+     "sku": "BLT-M10",
+     "desc": "Hex bolt M10",
+     "qty": 40,
+     "unit_price": 6.4,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1014",
+   "vendor_id": "V12",
+   "date": "2026-08-04",
+   "requester": "Production",
+   "lines": [
+    {
+     "sku": "CST-HSG",
+     "desc": "Pump housing casting",
+     "qty": 12,
+     "unit_price": 2240.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1015",
+   "vendor_id": "V12",
+   "date": "2026-08-31",
+   "requester": "Maintenance",
+   "lines": [
+    {
+     "sku": "CST-IMP",
+     "desc": "Impeller casting",
+     "qty": 20,
+     "unit_price": 1380.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1016",
+   "vendor_id": "V09",
+   "date": "2026-10-11",
+   "requester": "Dispatch",
+   "lines": [
+    {
+     "sku": "BRG-6305",
+     "desc": "Ball bearing 6305",
+     "qty": 12,
+     "unit_price": 238.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1017",
+   "vendor_id": "V02",
+   "date": "2026-06-21",
+   "requester": "Dispatch",
+   "lines": [
+    {
+     "sku": "BOX-CRT-L",
+     "desc": "Corrugated carton L",
+     "qty": 40,
+     "unit_price": 42.0,
+     "gst_pct": 12
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1018",
+   "vendor_id": "V02",
+   "date": "2026-07-02",
+   "requester": "Maintenance",
+   "lines": [
+    {
+     "sku": "BOX-CRT-M",
+     "desc": "Corrugated carton M",
+     "qty": 20,
+     "unit_price": 31.0,
+     "gst_pct": 12
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1019",
+   "vendor_id": "V12",
+   "date": "2026-06-08",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "CST-IMP",
+     "desc": "Impeller casting",
+     "qty": 10,
+     "unit_price": 1380.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "CST-HSG",
+     "desc": "Pump housing casting",
+     "qty": 10,
+     "unit_price": 2240.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1020",
+   "vendor_id": "V11",
+   "date": "2026-08-31",
+   "requester": "Maintenance",
+   "lines": [
+    {
+     "sku": "PLY-18",
+     "desc": "Plywood 18mm (sheet)",
+     "qty": 20,
+     "unit_price": 1850.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "PLT-WD",
+     "desc": "Wooden pallet",
+     "qty": 20,
+     "unit_price": 640.0,
+     "gst_pct": 12
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1021",
+   "vendor_id": "V03",
+   "date": "2026-09-24",
+   "requester": "Dispatch",
+   "lines": [
+    {
+     "sku": "BLT-M10",
+     "desc": "Hex bolt M10",
+     "qty": 400,
+     "unit_price": 6.4,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1022",
+   "vendor_id": "V06",
+   "date": "2026-07-18",
+   "requester": "Production",
+   "lines": [
+    {
+     "sku": "HDPE-GR",
+     "desc": "HDPE granules (kg)",
+     "qty": 50,
+     "unit_price": 112.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "PVC-PIPE",
+     "desc": "PVC pipe 2in (m)",
+     "qty": 50,
+     "unit_price": 96.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1023",
+   "vendor_id": "V02",
+   "date": "2026-09-04",
+   "requester": "Production",
+   "lines": [
+    {
+     "sku": "BOX-CRT-M",
+     "desc": "Corrugated carton M",
+     "qty": 80,
+     "unit_price": 31.0,
+     "gst_pct": 12
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1024",
+   "vendor_id": "V01",
+   "date": "2026-05-22",
+   "requester": "Maintenance",
+   "lines": [
+    {
+     "sku": "STL-PLT-6",
+     "desc": "MS plate 6mm (kg)",
+     "qty": 400,
+     "unit_price": 74.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1025",
+   "vendor_id": "V12",
+   "date": "2026-10-04",
+   "requester": "Production",
+   "lines": [
+    {
+     "sku": "CST-HSG",
+     "desc": "Pump housing casting",
+     "qty": 25,
+     "unit_price": 2240.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1026",
+   "vendor_id": "V11",
+   "date": "2026-08-27",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "PLY-18",
+     "desc": "Plywood 18mm (sheet)",
+     "qty": 10,
+     "unit_price": 1850.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1027",
+   "vendor_id": "V11",
+   "date": "2026-09-22",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "PLY-18",
+     "desc": "Plywood 18mm (sheet)",
+     "qty": 25,
+     "unit_price": 1850.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1028",
+   "vendor_id": "V01",
+   "date": "2026-11-06",
+   "requester": "Production",
+   "lines": [
+    {
+     "sku": "STL-ROD-12",
+     "desc": "Steel rod 12mm (kg)",
+     "qty": 80,
+     "unit_price": 68.5,
+     "gst_pct": 18
+    },
+    {
+     "sku": "STL-PLT-6",
+     "desc": "MS plate 6mm (kg)",
+     "qty": 400,
+     "unit_price": 74.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1029",
+   "vendor_id": "V08",
+   "date": "2026-08-05",
+   "requester": "Dispatch",
+   "lines": [
+    {
+     "sku": "DRL-10",
+     "desc": "HSS drill bit 10mm",
+     "qty": 100,
+     "unit_price": 145.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1030",
+   "vendor_id": "V04",
+   "date": "2026-09-30",
+   "requester": "Production",
+   "lines": [
+    {
+     "sku": "CBL-4SQ",
+     "desc": "Copper cable 4 sq mm (m)",
+     "qty": 40,
+     "unit_price": 58.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "MCB-32A",
+     "desc": "MCB 32A",
+     "qty": 10,
+     "unit_price": 310.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1031",
+   "vendor_id": "V09",
+   "date": "2026-08-15",
+   "requester": "Production",
+   "lines": [
+    {
+     "sku": "BRG-6305",
+     "desc": "Ball bearing 6305",
+     "qty": 20,
+     "unit_price": 238.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "BRG-6204",
+     "desc": "Ball bearing 6204",
+     "qty": 50,
+     "unit_price": 162.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1032",
+   "vendor_id": "V05",
+   "date": "2026-07-14",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "MSK-N95",
+     "desc": "N95 mask",
+     "qty": 200,
+     "unit_price": 45.0,
+     "gst_pct": 12
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1033",
+   "vendor_id": "V12",
+   "date": "2026-10-24",
+   "requester": "Maintenance",
+   "lines": [
+    {
+     "sku": "CST-HSG",
+     "desc": "Pump housing casting",
+     "qty": 4,
+     "unit_price": 2240.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "CST-IMP",
+     "desc": "Impeller casting",
+     "qty": 12,
+     "unit_price": 1380.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1034",
+   "vendor_id": "V02",
+   "date": "2026-10-27",
+   "requester": "Maintenance",
+   "lines": [
+    {
+     "sku": "BOX-CRT-M",
+     "desc": "Corrugated carton M",
+     "qty": 20,
+     "unit_price": 31.0,
+     "gst_pct": 12
+    },
+    {
+     "sku": "BOX-CRT-L",
+     "desc": "Corrugated carton L",
+     "qty": 100,
+     "unit_price": 42.0,
+     "gst_pct": 12
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1035",
+   "vendor_id": "V01",
+   "date": "2026-05-19",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "STL-PLT-6",
+     "desc": "MS plate 6mm (kg)",
+     "qty": 200,
+     "unit_price": 74.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "STL-ROD-12",
+     "desc": "Steel rod 12mm (kg)",
+     "qty": 50,
+     "unit_price": 68.5,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1036",
+   "vendor_id": "V11",
+   "date": "2026-08-24",
+   "requester": "Production",
+   "lines": [
+    {
+     "sku": "PLT-WD",
+     "desc": "Wooden pallet",
+     "qty": 20,
+     "unit_price": 640.0,
+     "gst_pct": 12
+    },
+    {
+     "sku": "PLY-18",
+     "desc": "Plywood 18mm (sheet)",
+     "qty": 25,
+     "unit_price": 1850.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1037",
+   "vendor_id": "V07",
+   "date": "2026-09-09",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "PNT-EPX",
+     "desc": "Epoxy primer (L)",
+     "qty": 6,
+     "unit_price": 389.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "THN-01",
+     "desc": "Thinner (L)",
+     "qty": 150,
+     "unit_price": 133.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "PNT-PU",
+     "desc": "PU topcoat (L)",
+     "qty": 6,
+     "unit_price": 455.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1038",
+   "vendor_id": "V05",
+   "date": "2026-07-02",
+   "requester": "Dispatch",
+   "lines": [
+    {
+     "sku": "GLV-NIT",
+     "desc": "Nitrile gloves (pair)",
+     "qty": 400,
+     "unit_price": 18.0,
+     "gst_pct": 12
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1039",
+   "vendor_id": "V10",
+   "date": "2026-07-26",
+   "requester": "Maintenance",
+   "lines": [
+    {
+     "sku": "ORG-50",
+     "desc": "O-ring 50mm",
+     "qty": 20,
+     "unit_price": 9.5,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1040",
+   "vendor_id": "V07",
+   "date": "2026-05-23",
+   "requester": "Production",
+   "lines": [
+    {
+     "sku": "PNT-EPX",
+     "desc": "Epoxy primer (L)",
+     "qty": 4,
+     "unit_price": 389.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1041",
+   "vendor_id": "V04",
+   "date": "2026-09-24",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "CBL-4SQ",
+     "desc": "Copper cable 4 sq mm (m)",
+     "qty": 150,
+     "unit_price": 58.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "MCB-32A",
+     "desc": "MCB 32A",
+     "qty": 6,
+     "unit_price": 310.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1042",
+   "vendor_id": "V08",
+   "date": "2026-08-04",
+   "requester": "Dispatch",
+   "lines": [
+    {
+     "sku": "DRL-10",
+     "desc": "HSS drill bit 10mm",
+     "qty": 80,
+     "unit_price": 145.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "GRD-DSC",
+     "desc": "Grinding disc 4in",
+     "qty": 400,
+     "unit_price": 38.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1043",
+   "vendor_id": "V04",
+   "date": "2026-08-24",
+   "requester": "Production",
+   "lines": [
+    {
+     "sku": "MCB-32A",
+     "desc": "MCB 32A",
+     "qty": 6,
+     "unit_price": 310.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "CBL-4SQ",
+     "desc": "Copper cable 4 sq mm (m)",
+     "qty": 200,
+     "unit_price": 58.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1044",
+   "vendor_id": "V05",
+   "date": "2026-07-06",
+   "requester": "Maintenance",
+   "lines": [
+    {
+     "sku": "MSK-N95",
+     "desc": "N95 mask",
+     "qty": 400,
+     "unit_price": 45.0,
+     "gst_pct": 12
+    },
+    {
+     "sku": "GLV-NIT",
+     "desc": "Nitrile gloves (pair)",
+     "qty": 20,
+     "unit_price": 18.0,
+     "gst_pct": 12
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1045",
+   "vendor_id": "V05",
+   "date": "2026-09-02",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "GLV-NIT",
+     "desc": "Nitrile gloves (pair)",
+     "qty": 40,
+     "unit_price": 18.0,
+     "gst_pct": 12
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1046",
+   "vendor_id": "V01",
+   "date": "2026-10-23",
+   "requester": "Production",
+   "lines": [
+    {
+     "sku": "STL-PLT-6",
+     "desc": "MS plate 6mm (kg)",
+     "qty": 400,
+     "unit_price": 74.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "STL-ROD-12",
+     "desc": "Steel rod 12mm (kg)",
+     "qty": 40,
+     "unit_price": 68.5,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1047",
+   "vendor_id": "V01",
+   "date": "2026-05-27",
+   "requester": "Dispatch",
+   "lines": [
+    {
+     "sku": "STL-PLT-6",
+     "desc": "MS plate 6mm (kg)",
+     "qty": 80,
+     "unit_price": 74.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "STL-ROD-12",
+     "desc": "Steel rod 12mm (kg)",
+     "qty": 150,
+     "unit_price": 68.5,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1048",
+   "vendor_id": "V04",
+   "date": "2026-10-20",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "MCB-32A",
+     "desc": "MCB 32A",
+     "qty": 10,
+     "unit_price": 310.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1049",
+   "vendor_id": "V11",
+   "date": "2026-10-29",
+   "requester": "Maintenance",
+   "lines": [
+    {
+     "sku": "PLY-18",
+     "desc": "Plywood 18mm (sheet)",
+     "qty": 12,
+     "unit_price": 1850.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "PLT-WD",
+     "desc": "Wooden pallet",
+     "qty": 12,
+     "unit_price": 640.0,
+     "gst_pct": 12
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1050",
+   "vendor_id": "V03",
+   "date": "2026-07-30",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "BLT-M10",
+     "desc": "Hex bolt M10",
+     "qty": 40,
+     "unit_price": 6.4,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1051",
+   "vendor_id": "V11",
+   "date": "2026-05-22",
+   "requester": "Production",
+   "lines": [
+    {
+     "sku": "PLT-WD",
+     "desc": "Wooden pallet",
+     "qty": 12,
+     "unit_price": 640.0,
+     "gst_pct": 12
+    },
+    {
+     "sku": "PLY-18",
+     "desc": "Plywood 18mm (sheet)",
+     "qty": 6,
+     "unit_price": 1850.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1052",
+   "vendor_id": "V12",
+   "date": "2026-06-10",
+   "requester": "Maintenance",
+   "lines": [
+    {
+     "sku": "CST-HSG",
+     "desc": "Pump housing casting",
+     "qty": 6,
+     "unit_price": 2240.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "CST-IMP",
+     "desc": "Impeller casting",
+     "qty": 25,
+     "unit_price": 1380.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1053",
+   "vendor_id": "V10",
+   "date": "2026-07-25",
+   "requester": "Production",
+   "lines": [
+    {
+     "sku": "GSK-RBR",
+     "desc": "Rubber gasket",
+     "qty": 150,
+     "unit_price": 22.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "ORG-50",
+     "desc": "O-ring 50mm",
+     "qty": 40,
+     "unit_price": 9.5,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1054",
+   "vendor_id": "V11",
+   "date": "2026-10-24",
+   "requester": "Dispatch",
+   "lines": [
+    {
+     "sku": "PLY-18",
+     "desc": "Plywood 18mm (sheet)",
+     "qty": 20,
+     "unit_price": 1850.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1055",
+   "vendor_id": "V03",
+   "date": "2026-05-23",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "NUT-M10",
+     "desc": "Hex nut M10",
+     "qty": 200,
+     "unit_price": 2.1,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1056",
+   "vendor_id": "V01",
+   "date": "2026-10-16",
+   "requester": "Maintenance",
+   "lines": [
+    {
+     "sku": "STL-PLT-6",
+     "desc": "MS plate 6mm (kg)",
+     "qty": 150,
+     "unit_price": 74.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "STL-ROD-12",
+     "desc": "Steel rod 12mm (kg)",
+     "qty": 200,
+     "unit_price": 68.5,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1057",
+   "vendor_id": "V02",
+   "date": "2026-08-31",
+   "requester": "Maintenance",
+   "lines": [
+    {
+     "sku": "BOX-CRT-M",
+     "desc": "Corrugated carton M",
+     "qty": 200,
+     "unit_price": 31.0,
+     "gst_pct": 12
+    },
+    {
+     "sku": "BOX-CRT-L",
+     "desc": "Corrugated carton L",
+     "qty": 20,
+     "unit_price": 42.0,
+     "gst_pct": 12
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1058",
+   "vendor_id": "V03",
+   "date": "2026-09-06",
+   "requester": "Maintenance",
+   "lines": [
+    {
+     "sku": "NUT-M10",
+     "desc": "Hex nut M10",
+     "qty": 200,
+     "unit_price": 2.1,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1059",
+   "vendor_id": "V02",
+   "date": "2026-11-13",
+   "requester": "Production",
+   "lines": [
+    {
+     "sku": "BOX-CRT-M",
+     "desc": "Corrugated carton M",
+     "qty": 20,
+     "unit_price": 31.0,
+     "gst_pct": 12
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1060",
+   "vendor_id": "V01",
+   "date": "2026-09-20",
+   "requester": "Dispatch",
+   "lines": [
+    {
+     "sku": "STL-PLT-6",
+     "desc": "MS plate 6mm (kg)",
+     "qty": 20,
+     "unit_price": 74.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1061",
+   "vendor_id": "V09",
+   "date": "2026-11-09",
+   "requester": "Dispatch",
+   "lines": [
+    {
+     "sku": "BRG-6204",
+     "desc": "Ball bearing 6204",
+     "qty": 200,
+     "unit_price": 162.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1062",
+   "vendor_id": "V07",
+   "date": "2026-11-11",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "PNT-PU",
+     "desc": "PU topcoat (L)",
+     "qty": 6,
+     "unit_price": 455.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1063",
+   "vendor_id": "V07",
+   "date": "2026-09-27",
+   "requester": "Production",
+   "lines": [
+    {
+     "sku": "PNT-EPX",
+     "desc": "Epoxy primer (L)",
+     "qty": 10,
+     "unit_price": 389.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "PNT-PU",
+     "desc": "PU topcoat (L)",
+     "qty": 10,
+     "unit_price": 455.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1064",
+   "vendor_id": "V11",
+   "date": "2026-08-09",
+   "requester": "Maintenance",
+   "lines": [
+    {
+     "sku": "PLY-18",
+     "desc": "Plywood 18mm (sheet)",
+     "qty": 6,
+     "unit_price": 1850.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1065",
+   "vendor_id": "V08",
+   "date": "2026-09-15",
+   "requester": "Production",
+   "lines": [
+    {
+     "sku": "GRD-DSC",
+     "desc": "Grinding disc 4in",
+     "qty": 20,
+     "unit_price": 38.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1066",
+   "vendor_id": "V06",
+   "date": "2026-09-21",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "PVC-PIPE",
+     "desc": "PVC pipe 2in (m)",
+     "qty": 40,
+     "unit_price": 96.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1067",
+   "vendor_id": "V06",
+   "date": "2026-07-15",
+   "requester": "Production",
+   "lines": [
+    {
+     "sku": "HDPE-GR",
+     "desc": "HDPE granules (kg)",
+     "qty": 100,
+     "unit_price": 112.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "PVC-PIPE",
+     "desc": "PVC pipe 2in (m)",
+     "qty": 20,
+     "unit_price": 96.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1068",
+   "vendor_id": "V01",
+   "date": "2026-09-21",
+   "requester": "Maintenance",
+   "lines": [
+    {
+     "sku": "STL-ROD-12",
+     "desc": "Steel rod 12mm (kg)",
+     "qty": 100,
+     "unit_price": 68.5,
+     "gst_pct": 18
+    },
+    {
+     "sku": "STL-PLT-6",
+     "desc": "MS plate 6mm (kg)",
+     "qty": 20,
+     "unit_price": 74.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1069",
+   "vendor_id": "V05",
+   "date": "2026-07-25",
+   "requester": "Dispatch",
+   "lines": [
+    {
+     "sku": "GLV-NIT",
+     "desc": "Nitrile gloves (pair)",
+     "qty": 150,
+     "unit_price": 18.0,
+     "gst_pct": 12
+    },
+    {
+     "sku": "MSK-N95",
+     "desc": "N95 mask",
+     "qty": 100,
+     "unit_price": 45.0,
+     "gst_pct": 12
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1070",
+   "vendor_id": "V08",
+   "date": "2026-10-31",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "GRD-DSC",
+     "desc": "Grinding disc 4in",
+     "qty": 40,
+     "unit_price": 38.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1071",
+   "vendor_id": "V08",
+   "date": "2026-11-14",
+   "requester": "Production",
+   "lines": [
+    {
+     "sku": "GRD-DSC",
+     "desc": "Grinding disc 4in",
+     "qty": 20,
+     "unit_price": 38.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1072",
+   "vendor_id": "V05",
+   "date": "2026-07-14",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "GLV-NIT",
+     "desc": "Nitrile gloves (pair)",
+     "qty": 100,
+     "unit_price": 18.0,
+     "gst_pct": 12
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1073",
+   "vendor_id": "V09",
+   "date": "2026-10-14",
+   "requester": "Dispatch",
+   "lines": [
+    {
+     "sku": "BRG-6305",
+     "desc": "Ball bearing 6305",
+     "qty": 4,
+     "unit_price": 238.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1074",
+   "vendor_id": "V12",
+   "date": "2026-07-02",
+   "requester": "Production",
+   "lines": [
+    {
+     "sku": "CST-HSG",
+     "desc": "Pump housing casting",
+     "qty": 25,
+     "unit_price": 2240.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "CST-IMP",
+     "desc": "Impeller casting",
+     "qty": 4,
+     "unit_price": 1380.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1075",
+   "vendor_id": "V11",
+   "date": "2026-05-24",
+   "requester": "Dispatch",
+   "lines": [
+    {
+     "sku": "PLT-WD",
+     "desc": "Wooden pallet",
+     "qty": 10,
+     "unit_price": 640.0,
+     "gst_pct": 12
+    },
+    {
+     "sku": "PLY-18",
+     "desc": "Plywood 18mm (sheet)",
+     "qty": 10,
+     "unit_price": 1850.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1076",
+   "vendor_id": "V09",
+   "date": "2026-05-30",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "BRG-6305",
+     "desc": "Ball bearing 6305",
+     "qty": 6,
+     "unit_price": 238.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "BRG-6204",
+     "desc": "Ball bearing 6204",
+     "qty": 80,
+     "unit_price": 162.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1077",
+   "vendor_id": "V02",
+   "date": "2026-06-04",
+   "requester": "Maintenance",
+   "lines": [
+    {
+     "sku": "BOX-CRT-M",
+     "desc": "Corrugated carton M",
+     "qty": 50,
+     "unit_price": 31.0,
+     "gst_pct": 12
+    },
+    {
+     "sku": "BOX-CRT-L",
+     "desc": "Corrugated carton L",
+     "qty": 80,
+     "unit_price": 42.0,
+     "gst_pct": 12
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1078",
+   "vendor_id": "V01",
+   "date": "2026-10-08",
+   "requester": "Maintenance",
+   "lines": [
+    {
+     "sku": "STL-PLT-6",
+     "desc": "MS plate 6mm (kg)",
+     "qty": 80,
+     "unit_price": 74.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "STL-ROD-12",
+     "desc": "Steel rod 12mm (kg)",
+     "qty": 80,
+     "unit_price": 68.5,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1079",
+   "vendor_id": "V04",
+   "date": "2026-09-09",
+   "requester": "Production",
+   "lines": [
+    {
+     "sku": "MCB-32A",
+     "desc": "MCB 32A",
+     "qty": 12,
+     "unit_price": 310.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "CBL-4SQ",
+     "desc": "Copper cable 4 sq mm (m)",
+     "qty": 40,
+     "unit_price": 58.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1080",
+   "vendor_id": "V09",
+   "date": "2026-08-08",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "BRG-6305",
+     "desc": "Ball bearing 6305",
+     "qty": 25,
+     "unit_price": 238.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1081",
+   "vendor_id": "V05",
+   "date": "2026-08-20",
+   "requester": "Production",
+   "lines": [
+    {
+     "sku": "MSK-N95",
+     "desc": "N95 mask",
+     "qty": 40,
+     "unit_price": 45.0,
+     "gst_pct": 12
+    },
+    {
+     "sku": "GLV-NIT",
+     "desc": "Nitrile gloves (pair)",
+     "qty": 100,
+     "unit_price": 18.0,
+     "gst_pct": 12
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1082",
+   "vendor_id": "V08",
+   "date": "2026-07-31",
+   "requester": "Production",
+   "lines": [
+    {
+     "sku": "DRL-10",
+     "desc": "HSS drill bit 10mm",
+     "qty": 200,
+     "unit_price": 145.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1083",
+   "vendor_id": "V07",
+   "date": "2026-10-19",
+   "requester": "Production",
+   "lines": [
+    {
+     "sku": "PNT-EPX",
+     "desc": "Epoxy primer (L)",
+     "qty": 4,
+     "unit_price": 389.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1084",
+   "vendor_id": "V09",
+   "date": "2026-07-21",
+   "requester": "Maintenance",
+   "lines": [
+    {
+     "sku": "BRG-6204",
+     "desc": "Ball bearing 6204",
+     "qty": 50,
+     "unit_price": 162.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "BRG-6305",
+     "desc": "Ball bearing 6305",
+     "qty": 12,
+     "unit_price": 238.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1085",
+   "vendor_id": "V03",
+   "date": "2026-08-28",
+   "requester": "Dispatch",
+   "lines": [
+    {
+     "sku": "NUT-M10",
+     "desc": "Hex nut M10",
+     "qty": 100,
+     "unit_price": 2.1,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1086",
+   "vendor_id": "V08",
+   "date": "2026-07-17",
+   "requester": "Production",
+   "lines": [
+    {
+     "sku": "DRL-10",
+     "desc": "HSS drill bit 10mm",
+     "qty": 80,
+     "unit_price": 145.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "GRD-DSC",
+     "desc": "Grinding disc 4in",
+     "qty": 400,
+     "unit_price": 38.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1087",
+   "vendor_id": "V08",
+   "date": "2026-09-10",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "DRL-10",
+     "desc": "HSS drill bit 10mm",
+     "qty": 40,
+     "unit_price": 145.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "GRD-DSC",
+     "desc": "Grinding disc 4in",
+     "qty": 100,
+     "unit_price": 38.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1088",
+   "vendor_id": "V04",
+   "date": "2026-11-08",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "MCB-32A",
+     "desc": "MCB 32A",
+     "qty": 20,
+     "unit_price": 310.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "CBL-4SQ",
+     "desc": "Copper cable 4 sq mm (m)",
+     "qty": 100,
+     "unit_price": 58.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1089",
+   "vendor_id": "V07",
+   "date": "2026-08-12",
+   "requester": "Maintenance",
+   "lines": [
+    {
+     "sku": "PNT-PU",
+     "desc": "PU topcoat (L)",
+     "qty": 25,
+     "unit_price": 455.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1090",
+   "vendor_id": "V11",
+   "date": "2026-09-03",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "PLY-18",
+     "desc": "Plywood 18mm (sheet)",
+     "qty": 25,
+     "unit_price": 1850.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "PLT-WD",
+     "desc": "Wooden pallet",
+     "qty": 20,
+     "unit_price": 640.0,
+     "gst_pct": 12
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1091",
+   "vendor_id": "V09",
+   "date": "2026-07-14",
+   "requester": "Dispatch",
+   "lines": [
+    {
+     "sku": "BRG-6305",
+     "desc": "Ball bearing 6305",
+     "qty": 6,
+     "unit_price": 238.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "BRG-6204",
+     "desc": "Ball bearing 6204",
+     "qty": 20,
+     "unit_price": 162.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1092",
+   "vendor_id": "V11",
+   "date": "2026-10-19",
+   "requester": "Production",
+   "lines": [
+    {
+     "sku": "PLY-18",
+     "desc": "Plywood 18mm (sheet)",
+     "qty": 25,
+     "unit_price": 1850.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "PLT-WD",
+     "desc": "Wooden pallet",
+     "qty": 10,
+     "unit_price": 640.0,
+     "gst_pct": 12
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1093",
+   "vendor_id": "V07",
+   "date": "2026-06-18",
+   "requester": "Production",
+   "lines": [
+    {
+     "sku": "PNT-EPX",
+     "desc": "Epoxy primer (L)",
+     "qty": 10,
+     "unit_price": 389.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "THN-01",
+     "desc": "Thinner (L)",
+     "qty": 400,
+     "unit_price": 133.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1094",
+   "vendor_id": "V01",
+   "date": "2026-09-27",
+   "requester": "Dispatch",
+   "lines": [
+    {
+     "sku": "STL-ROD-12",
+     "desc": "Steel rod 12mm (kg)",
+     "qty": 50,
+     "unit_price": 68.5,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1095",
+   "vendor_id": "V01",
+   "date": "2026-05-20",
+   "requester": "Production",
+   "lines": [
+    {
+     "sku": "STL-ROD-12",
+     "desc": "Steel rod 12mm (kg)",
+     "qty": 400,
+     "unit_price": 68.5,
+     "gst_pct": 18
+    },
+    {
+     "sku": "STL-PLT-6",
+     "desc": "MS plate 6mm (kg)",
+     "qty": 80,
+     "unit_price": 74.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1096",
+   "vendor_id": "V04",
+   "date": "2026-08-05",
+   "requester": "Production",
+   "lines": [
+    {
+     "sku": "CBL-4SQ",
+     "desc": "Copper cable 4 sq mm (m)",
+     "qty": 200,
+     "unit_price": 58.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1097",
+   "vendor_id": "V03",
+   "date": "2026-10-16",
+   "requester": "Dispatch",
+   "lines": [
+    {
+     "sku": "BLT-M10",
+     "desc": "Hex bolt M10",
+     "qty": 50,
+     "unit_price": 6.4,
+     "gst_pct": 18
+    },
+    {
+     "sku": "NUT-M10",
+     "desc": "Hex nut M10",
+     "qty": 200,
+     "unit_price": 2.1,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1098",
+   "vendor_id": "V12",
+   "date": "2026-05-22",
+   "requester": "Dispatch",
+   "lines": [
+    {
+     "sku": "CST-HSG",
+     "desc": "Pump housing casting",
+     "qty": 12,
+     "unit_price": 2240.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "CST-IMP",
+     "desc": "Impeller casting",
+     "qty": 12,
+     "unit_price": 1380.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1099",
+   "vendor_id": "V04",
+   "date": "2026-07-01",
+   "requester": "Production",
+   "lines": [
+    {
+     "sku": "MCB-32A",
+     "desc": "MCB 32A",
+     "qty": 25,
+     "unit_price": 310.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1100",
+   "vendor_id": "V01",
+   "date": "2026-06-28",
+   "requester": "Production",
+   "lines": [
+    {
+     "sku": "STL-PLT-6",
+     "desc": "MS plate 6mm (kg)",
+     "qty": 40,
+     "unit_price": 74.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1101",
+   "vendor_id": "V06",
+   "date": "2026-11-13",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "PVC-PIPE",
+     "desc": "PVC pipe 2in (m)",
+     "qty": 400,
+     "unit_price": 96.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1102",
+   "vendor_id": "V07",
+   "date": "2026-07-28",
+   "requester": "Production",
+   "lines": [
+    {
+     "sku": "PNT-PU",
+     "desc": "PU topcoat (L)",
+     "qty": 12,
+     "unit_price": 455.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "PNT-EPX",
+     "desc": "Epoxy primer (L)",
+     "qty": 10,
+     "unit_price": 389.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "THN-01",
+     "desc": "Thinner (L)",
+     "qty": 40,
+     "unit_price": 133.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1103",
+   "vendor_id": "V02",
+   "date": "2026-08-23",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "BOX-CRT-L",
+     "desc": "Corrugated carton L",
+     "qty": 150,
+     "unit_price": 42.0,
+     "gst_pct": 12
+    },
+    {
+     "sku": "BOX-CRT-M",
+     "desc": "Corrugated carton M",
+     "qty": 20,
+     "unit_price": 31.0,
+     "gst_pct": 12
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1104",
+   "vendor_id": "V08",
+   "date": "2026-07-06",
+   "requester": "Dispatch",
+   "lines": [
+    {
+     "sku": "DRL-10",
+     "desc": "HSS drill bit 10mm",
+     "qty": 100,
+     "unit_price": 145.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "GRD-DSC",
+     "desc": "Grinding disc 4in",
+     "qty": 50,
+     "unit_price": 38.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1105",
+   "vendor_id": "V05",
+   "date": "2026-10-22",
+   "requester": "Production",
+   "lines": [
+    {
+     "sku": "GLV-NIT",
+     "desc": "Nitrile gloves (pair)",
+     "qty": 100,
+     "unit_price": 18.0,
+     "gst_pct": 12
+    },
+    {
+     "sku": "MSK-N95",
+     "desc": "N95 mask",
+     "qty": 200,
+     "unit_price": 45.0,
+     "gst_pct": 12
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1106",
+   "vendor_id": "V11",
+   "date": "2026-10-19",
+   "requester": "Production",
+   "lines": [
+    {
+     "sku": "PLY-18",
+     "desc": "Plywood 18mm (sheet)",
+     "qty": 12,
+     "unit_price": 1850.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "PLT-WD",
+     "desc": "Wooden pallet",
+     "qty": 10,
+     "unit_price": 640.0,
+     "gst_pct": 12
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1107",
+   "vendor_id": "V05",
+   "date": "2026-09-08",
+   "requester": "Maintenance",
+   "lines": [
+    {
+     "sku": "MSK-N95",
+     "desc": "N95 mask",
+     "qty": 400,
+     "unit_price": 45.0,
+     "gst_pct": 12
+    },
+    {
+     "sku": "GLV-NIT",
+     "desc": "Nitrile gloves (pair)",
+     "qty": 200,
+     "unit_price": 18.0,
+     "gst_pct": 12
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1108",
+   "vendor_id": "V06",
+   "date": "2026-11-05",
+   "requester": "Production",
+   "lines": [
+    {
+     "sku": "PVC-PIPE",
+     "desc": "PVC pipe 2in (m)",
+     "qty": 40,
+     "unit_price": 96.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "HDPE-GR",
+     "desc": "HDPE granules (kg)",
+     "qty": 50,
+     "unit_price": 112.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1109",
+   "vendor_id": "V02",
+   "date": "2026-06-17",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "BOX-CRT-L",
+     "desc": "Corrugated carton L",
+     "qty": 40,
+     "unit_price": 42.0,
+     "gst_pct": 12
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1110",
+   "vendor_id": "V07",
+   "date": "2026-07-21",
+   "requester": "Dispatch",
+   "lines": [
+    {
+     "sku": "PNT-EPX",
+     "desc": "Epoxy primer (L)",
+     "qty": 20,
+     "unit_price": 389.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "PNT-PU",
+     "desc": "PU topcoat (L)",
+     "qty": 25,
+     "unit_price": 455.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1111",
+   "vendor_id": "V06",
+   "date": "2026-06-08",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "HDPE-GR",
+     "desc": "HDPE granules (kg)",
+     "qty": 400,
+     "unit_price": 112.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1112",
+   "vendor_id": "V08",
+   "date": "2026-09-08",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "DRL-10",
+     "desc": "HSS drill bit 10mm",
+     "qty": 400,
+     "unit_price": 145.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1113",
+   "vendor_id": "V06",
+   "date": "2026-09-10",
+   "requester": "Dispatch",
+   "lines": [
+    {
+     "sku": "HDPE-GR",
+     "desc": "HDPE granules (kg)",
+     "qty": 200,
+     "unit_price": 112.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1114",
+   "vendor_id": "V12",
+   "date": "2026-07-10",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "CST-HSG",
+     "desc": "Pump housing casting",
+     "qty": 20,
+     "unit_price": 2240.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1115",
+   "vendor_id": "V01",
+   "date": "2026-11-03",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "STL-PLT-6",
+     "desc": "MS plate 6mm (kg)",
+     "qty": 20,
+     "unit_price": 74.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1116",
+   "vendor_id": "V06",
+   "date": "2026-07-21",
+   "requester": "Maintenance",
+   "lines": [
+    {
+     "sku": "HDPE-GR",
+     "desc": "HDPE granules (kg)",
+     "qty": 40,
+     "unit_price": 112.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1117",
+   "vendor_id": "V11",
+   "date": "2026-10-17",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "PLY-18",
+     "desc": "Plywood 18mm (sheet)",
+     "qty": 12,
+     "unit_price": 1850.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "PLT-WD",
+     "desc": "Wooden pallet",
+     "qty": 6,
+     "unit_price": 640.0,
+     "gst_pct": 12
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1118",
+   "vendor_id": "V01",
+   "date": "2026-08-28",
+   "requester": "Production",
+   "lines": [
+    {
+     "sku": "STL-ROD-12",
+     "desc": "Steel rod 12mm (kg)",
+     "qty": 80,
+     "unit_price": 68.5,
+     "gst_pct": 18
+    },
+    {
+     "sku": "STL-PLT-6",
+     "desc": "MS plate 6mm (kg)",
+     "qty": 200,
+     "unit_price": 74.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1119",
+   "vendor_id": "V08",
+   "date": "2026-10-08",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "DRL-10",
+     "desc": "HSS drill bit 10mm",
+     "qty": 80,
+     "unit_price": 145.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1120",
+   "vendor_id": "V06",
+   "date": "2026-07-04",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "PVC-PIPE",
+     "desc": "PVC pipe 2in (m)",
+     "qty": 100,
+     "unit_price": 96.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "HDPE-GR",
+     "desc": "HDPE granules (kg)",
+     "qty": 80,
+     "unit_price": 112.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1121",
+   "vendor_id": "V01",
+   "date": "2026-06-23",
+   "requester": "Dispatch",
+   "lines": [
+    {
+     "sku": "STL-ROD-12",
+     "desc": "Steel rod 12mm (kg)",
+     "qty": 80,
+     "unit_price": 68.5,
+     "gst_pct": 18
+    },
+    {
+     "sku": "STL-PLT-6",
+     "desc": "MS plate 6mm (kg)",
+     "qty": 80,
+     "unit_price": 74.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1122",
+   "vendor_id": "V02",
+   "date": "2026-06-12",
+   "requester": "Production",
+   "lines": [
+    {
+     "sku": "BOX-CRT-L",
+     "desc": "Corrugated carton L",
+     "qty": 100,
+     "unit_price": 42.0,
+     "gst_pct": 12
+    },
+    {
+     "sku": "BOX-CRT-M",
+     "desc": "Corrugated carton M",
+     "qty": 100,
+     "unit_price": 31.0,
+     "gst_pct": 12
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1123",
+   "vendor_id": "V11",
+   "date": "2026-06-04",
+   "requester": "Maintenance",
+   "lines": [
+    {
+     "sku": "PLY-18",
+     "desc": "Plywood 18mm (sheet)",
+     "qty": 10,
+     "unit_price": 1850.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "PLT-WD",
+     "desc": "Wooden pallet",
+     "qty": 4,
+     "unit_price": 640.0,
+     "gst_pct": 12
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1124",
+   "vendor_id": "V10",
+   "date": "2026-06-12",
+   "requester": "Production",
+   "lines": [
+    {
+     "sku": "GSK-RBR",
+     "desc": "Rubber gasket",
+     "qty": 400,
+     "unit_price": 22.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "ORG-50",
+     "desc": "O-ring 50mm",
+     "qty": 80,
+     "unit_price": 9.5,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1125",
+   "vendor_id": "V04",
+   "date": "2026-09-06",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "MCB-32A",
+     "desc": "MCB 32A",
+     "qty": 12,
+     "unit_price": 310.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1126",
+   "vendor_id": "V10",
+   "date": "2026-09-17",
+   "requester": "Dispatch",
+   "lines": [
+    {
+     "sku": "ORG-50",
+     "desc": "O-ring 50mm",
+     "qty": 100,
+     "unit_price": 9.5,
+     "gst_pct": 18
+    },
+    {
+     "sku": "GSK-RBR",
+     "desc": "Rubber gasket",
+     "qty": 40,
+     "unit_price": 22.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1127",
+   "vendor_id": "V07",
+   "date": "2026-06-11",
+   "requester": "Dispatch",
+   "lines": [
+    {
+     "sku": "PNT-EPX",
+     "desc": "Epoxy primer (L)",
+     "qty": 10,
+     "unit_price": 389.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "THN-01",
+     "desc": "Thinner (L)",
+     "qty": 50,
+     "unit_price": 133.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "PNT-PU",
+     "desc": "PU topcoat (L)",
+     "qty": 10,
+     "unit_price": 455.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1128",
+   "vendor_id": "V04",
+   "date": "2026-07-31",
+   "requester": "Dispatch",
+   "lines": [
+    {
+     "sku": "MCB-32A",
+     "desc": "MCB 32A",
+     "qty": 12,
+     "unit_price": 310.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "CBL-4SQ",
+     "desc": "Copper cable 4 sq mm (m)",
+     "qty": 400,
+     "unit_price": 58.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1129",
+   "vendor_id": "V02",
+   "date": "2026-07-23",
+   "requester": "Maintenance",
+   "lines": [
+    {
+     "sku": "BOX-CRT-L",
+     "desc": "Corrugated carton L",
+     "qty": 20,
+     "unit_price": 42.0,
+     "gst_pct": 12
+    },
+    {
+     "sku": "BOX-CRT-M",
+     "desc": "Corrugated carton M",
+     "qty": 400,
+     "unit_price": 31.0,
+     "gst_pct": 12
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1130",
+   "vendor_id": "V08",
+   "date": "2026-09-28",
+   "requester": "Dispatch",
+   "lines": [
+    {
+     "sku": "DRL-10",
+     "desc": "HSS drill bit 10mm",
+     "qty": 150,
+     "unit_price": 145.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1131",
+   "vendor_id": "V11",
+   "date": "2026-06-24",
+   "requester": "Production",
+   "lines": [
+    {
+     "sku": "PLT-WD",
+     "desc": "Wooden pallet",
+     "qty": 4,
+     "unit_price": 640.0,
+     "gst_pct": 12
+    },
+    {
+     "sku": "PLY-18",
+     "desc": "Plywood 18mm (sheet)",
+     "qty": 12,
+     "unit_price": 1850.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1132",
+   "vendor_id": "V11",
+   "date": "2026-09-14",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "PLT-WD",
+     "desc": "Wooden pallet",
+     "qty": 12,
+     "unit_price": 640.0,
+     "gst_pct": 12
+    },
+    {
+     "sku": "PLY-18",
+     "desc": "Plywood 18mm (sheet)",
+     "qty": 6,
+     "unit_price": 1850.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1133",
+   "vendor_id": "V06",
+   "date": "2026-10-15",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "HDPE-GR",
+     "desc": "HDPE granules (kg)",
+     "qty": 150,
+     "unit_price": 112.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1134",
+   "vendor_id": "V02",
+   "date": "2026-06-06",
+   "requester": "Maintenance",
+   "lines": [
+    {
+     "sku": "BOX-CRT-M",
+     "desc": "Corrugated carton M",
+     "qty": 100,
+     "unit_price": 31.0,
+     "gst_pct": 12
+    },
+    {
+     "sku": "BOX-CRT-L",
+     "desc": "Corrugated carton L",
+     "qty": 20,
+     "unit_price": 42.0,
+     "gst_pct": 12
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1135",
+   "vendor_id": "V09",
+   "date": "2026-09-19",
+   "requester": "Dispatch",
+   "lines": [
+    {
+     "sku": "BRG-6305",
+     "desc": "Ball bearing 6305",
+     "qty": 4,
+     "unit_price": 238.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "BRG-6204",
+     "desc": "Ball bearing 6204",
+     "qty": 200,
+     "unit_price": 162.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1136",
+   "vendor_id": "V06",
+   "date": "2026-08-28",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "HDPE-GR",
+     "desc": "HDPE granules (kg)",
+     "qty": 150,
+     "unit_price": 112.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "PVC-PIPE",
+     "desc": "PVC pipe 2in (m)",
+     "qty": 100,
+     "unit_price": 96.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1137",
+   "vendor_id": "V08",
+   "date": "2026-08-27",
+   "requester": "Dispatch",
+   "lines": [
+    {
+     "sku": "DRL-10",
+     "desc": "HSS drill bit 10mm",
+     "qty": 40,
+     "unit_price": 145.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "GRD-DSC",
+     "desc": "Grinding disc 4in",
+     "qty": 80,
+     "unit_price": 38.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1138",
+   "vendor_id": "V04",
+   "date": "2026-10-08",
+   "requester": "Dispatch",
+   "lines": [
+    {
+     "sku": "CBL-4SQ",
+     "desc": "Copper cable 4 sq mm (m)",
+     "qty": 40,
+     "unit_price": 58.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1139",
+   "vendor_id": "V04",
+   "date": "2026-09-17",
+   "requester": "Production",
+   "lines": [
+    {
+     "sku": "MCB-32A",
+     "desc": "MCB 32A",
+     "qty": 4,
+     "unit_price": 310.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "CBL-4SQ",
+     "desc": "Copper cable 4 sq mm (m)",
+     "qty": 100,
+     "unit_price": 58.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1140",
+   "vendor_id": "V01",
+   "date": "2026-05-28",
+   "requester": "Dispatch",
+   "lines": [
+    {
+     "sku": "STL-ROD-12",
+     "desc": "Steel rod 12mm (kg)",
+     "qty": 80,
+     "unit_price": 68.5,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1141",
+   "vendor_id": "V01",
+   "date": "2026-11-14",
+   "requester": "Maintenance",
+   "lines": [
+    {
+     "sku": "STL-ROD-12",
+     "desc": "Steel rod 12mm (kg)",
+     "qty": 400,
+     "unit_price": 68.5,
+     "gst_pct": 18
+    },
+    {
+     "sku": "STL-PLT-6",
+     "desc": "MS plate 6mm (kg)",
+     "qty": 400,
+     "unit_price": 74.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1142",
+   "vendor_id": "V02",
+   "date": "2026-11-25",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "BOX-CRT-M",
+     "desc": "Corrugated carton M",
+     "qty": 400,
+     "unit_price": 31.0,
+     "gst_pct": 12
+    },
+    {
+     "sku": "BOX-CRT-L",
+     "desc": "Corrugated carton L",
+     "qty": 150,
+     "unit_price": 42.0,
+     "gst_pct": 12
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1143",
+   "vendor_id": "V02",
+   "date": "2026-11-22",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "BOX-CRT-M",
+     "desc": "Corrugated carton M",
+     "qty": 150,
+     "unit_price": 31.0,
+     "gst_pct": 12
+    },
+    {
+     "sku": "BOX-CRT-L",
+     "desc": "Corrugated carton L",
+     "qty": 150,
+     "unit_price": 42.0,
+     "gst_pct": 12
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1144",
+   "vendor_id": "V03",
+   "date": "2026-11-20",
+   "requester": "Maintenance",
+   "lines": [
+    {
+     "sku": "NUT-M10",
+     "desc": "Hex nut M10",
+     "qty": 200,
+     "unit_price": 2.1,
+     "gst_pct": 18
+    },
+    {
+     "sku": "BLT-M10",
+     "desc": "Hex bolt M10",
+     "qty": 80,
+     "unit_price": 6.4,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1145",
+   "vendor_id": "V04",
+   "date": "2026-11-25",
+   "requester": "Dispatch",
+   "lines": [
+    {
+     "sku": "MCB-32A",
+     "desc": "MCB 32A",
+     "qty": 20,
+     "unit_price": 310.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1146",
+   "vendor_id": "V05",
+   "date": "2026-11-21",
+   "requester": "Production",
+   "lines": [
+    {
+     "sku": "MSK-N95",
+     "desc": "N95 mask",
+     "qty": 40,
+     "unit_price": 45.0,
+     "gst_pct": 12
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1147",
+   "vendor_id": "V05",
+   "date": "2026-11-24",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "MSK-N95",
+     "desc": "N95 mask",
+     "qty": 100,
+     "unit_price": 45.0,
+     "gst_pct": 12
+    },
+    {
+     "sku": "GLV-NIT",
+     "desc": "Nitrile gloves (pair)",
+     "qty": 400,
+     "unit_price": 18.0,
+     "gst_pct": 12
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1148",
+   "vendor_id": "V06",
+   "date": "2026-11-21",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "HDPE-GR",
+     "desc": "HDPE granules (kg)",
+     "qty": 400,
+     "unit_price": 112.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1149",
+   "vendor_id": "V08",
+   "date": "2026-11-17",
+   "requester": "Dispatch",
+   "lines": [
+    {
+     "sku": "GRD-DSC",
+     "desc": "Grinding disc 4in",
+     "qty": 400,
+     "unit_price": 38.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "DRL-10",
+     "desc": "HSS drill bit 10mm",
+     "qty": 80,
+     "unit_price": 145.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1150",
+   "vendor_id": "V08",
+   "date": "2026-11-25",
+   "requester": "Production",
+   "lines": [
+    {
+     "sku": "DRL-10",
+     "desc": "HSS drill bit 10mm",
+     "qty": 150,
+     "unit_price": 145.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "GRD-DSC",
+     "desc": "Grinding disc 4in",
+     "qty": 100,
+     "unit_price": 38.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1151",
+   "vendor_id": "V09",
+   "date": "2026-11-15",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "BRG-6204",
+     "desc": "Ball bearing 6204",
+     "qty": 150,
+     "unit_price": 162.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1152",
+   "vendor_id": "V10",
+   "date": "2026-11-24",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "ORG-50",
+     "desc": "O-ring 50mm",
+     "qty": 400,
+     "unit_price": 9.5,
+     "gst_pct": 18
+    },
+    {
+     "sku": "GSK-RBR",
+     "desc": "Rubber gasket",
+     "qty": 150,
+     "unit_price": 22.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1153",
+   "vendor_id": "V11",
+   "date": "2026-11-16",
+   "requester": "Production",
+   "lines": [
+    {
+     "sku": "PLY-18",
+     "desc": "Plywood 18mm (sheet)",
+     "qty": 10,
+     "unit_price": 1850.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "PLT-WD",
+     "desc": "Wooden pallet",
+     "qty": 4,
+     "unit_price": 640.0,
+     "gst_pct": 12
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1154",
+   "vendor_id": "V11",
+   "date": "2026-11-21",
+   "requester": "Production",
+   "lines": [
+    {
+     "sku": "PLY-18",
+     "desc": "Plywood 18mm (sheet)",
+     "qty": 12,
+     "unit_price": 1850.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1155",
+   "vendor_id": "V12",
+   "date": "2026-11-25",
+   "requester": "Maintenance",
+   "lines": [
+    {
+     "sku": "CST-HSG",
+     "desc": "Pump housing casting",
+     "qty": 12,
+     "unit_price": 2240.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1156",
+   "vendor_id": "V07",
+   "date": "2026-11-24",
+   "requester": "Dispatch",
+   "lines": [
+    {
+     "sku": "THN-01",
+     "desc": "Thinner (L)",
+     "qty": 200,
+     "unit_price": 133.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "PNT-EPX",
+     "desc": "Epoxy primer (L)",
+     "qty": 4,
+     "unit_price": 389.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "PNT-PU",
+     "desc": "PU topcoat (L)",
+     "qty": 6,
+     "unit_price": 455.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1157",
+   "vendor_id": "V03",
+   "date": "2026-11-19",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "BLT-M10",
+     "desc": "Hex bolt M10",
+     "qty": 2000,
+     "unit_price": 6.4,
+     "gst_pct": 18
+    },
+    {
+     "sku": "NUT-M10",
+     "desc": "Hex nut M10",
+     "qty": 2000,
+     "unit_price": 2.1,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1158",
+   "vendor_id": "V10",
+   "date": "2026-11-22",
+   "requester": "Maintenance",
+   "lines": [
+    {
+     "sku": "GSK-RBR",
+     "desc": "Rubber gasket",
+     "qty": 500,
+     "unit_price": 22.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1159",
+   "vendor_id": "V01",
+   "date": "2026-11-20",
+   "requester": "Dispatch",
+   "lines": [
+    {
+     "sku": "STL-ROD-12",
+     "desc": "Steel rod 12mm (kg)",
+     "qty": 400,
+     "unit_price": 68.5,
+     "gst_pct": 18
+    },
+    {
+     "sku": "STL-PLT-6",
+     "desc": "MS plate 6mm (kg)",
+     "qty": 250,
+     "unit_price": 74.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1160",
+   "vendor_id": "V06",
+   "date": "2026-11-24",
+   "requester": "Maintenance",
+   "lines": [
+    {
+     "sku": "HDPE-GR",
+     "desc": "HDPE granules (kg)",
+     "qty": 300,
+     "unit_price": 112.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1161",
+   "vendor_id": "V09",
+   "date": "2026-11-18",
+   "requester": "Dispatch",
+   "lines": [
+    {
+     "sku": "BRG-6204",
+     "desc": "Ball bearing 6204",
+     "qty": 120,
+     "unit_price": 162.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "BRG-6305",
+     "desc": "Ball bearing 6305",
+     "qty": 80,
+     "unit_price": 238.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1162",
+   "vendor_id": "V12",
+   "date": "2026-11-25",
+   "requester": "Dispatch",
+   "lines": [
+    {
+     "sku": "CST-HSG",
+     "desc": "Pump housing casting",
+     "qty": 12,
+     "unit_price": 2240.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1163",
+   "vendor_id": "V07",
+   "date": "2026-11-23",
+   "requester": "Dispatch",
+   "lines": [
+    {
+     "sku": "PNT-EPX",
+     "desc": "Epoxy primer (L)",
+     "qty": 37,
+     "unit_price": 389.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "PNT-PU",
+     "desc": "PU topcoat (L)",
+     "qty": 23,
+     "unit_price": 455.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "THN-01",
+     "desc": "Thinner (L)",
+     "qty": 19,
+     "unit_price": 133.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1164",
+   "vendor_id": "V02",
+   "date": "2026-11-26",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "BOX-CRT-L",
+     "desc": "Corrugated carton L",
+     "qty": 300,
+     "unit_price": 42.0,
+     "gst_pct": 12
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1165",
+   "vendor_id": "V05",
+   "date": "2026-12-02",
+   "requester": "Dispatch",
+   "lines": [
+    {
+     "sku": "GLV-NIT",
+     "desc": "Nitrile gloves (pair)",
+     "qty": 80,
+     "unit_price": 18.0,
+     "gst_pct": 12
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1166",
+   "vendor_id": "V08",
+   "date": "2026-12-02",
+   "requester": "Production",
+   "lines": [
+    {
+     "sku": "GRD-DSC",
+     "desc": "Grinding disc 4in",
+     "qty": 40,
+     "unit_price": 38.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "DRL-10",
+     "desc": "HSS drill bit 10mm",
+     "qty": 40,
+     "unit_price": 145.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1167",
+   "vendor_id": "V11",
+   "date": "2026-12-01",
+   "requester": "Dispatch",
+   "lines": [
+    {
+     "sku": "PLT-WD",
+     "desc": "Wooden pallet",
+     "qty": 12,
+     "unit_price": 640.0,
+     "gst_pct": 12
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1168",
+   "vendor_id": "V07",
+   "date": "2026-12-01",
+   "requester": "Maintenance",
+   "lines": [
+    {
+     "sku": "PNT-EPX",
+     "desc": "Epoxy primer (L)",
+     "qty": 41,
+     "unit_price": 389.0,
+     "gst_pct": 18
+    },
+    {
+     "sku": "THN-01",
+     "desc": "Thinner (L)",
+     "qty": 27,
+     "unit_price": 133.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1169",
+   "vendor_id": "V09",
+   "date": "2026-11-29",
+   "requester": "Stores",
+   "lines": [
+    {
+     "sku": "BRG-6204",
+     "desc": "Ball bearing 6204",
+     "qty": 60,
+     "unit_price": 162.0,
+     "gst_pct": 18
+    }
+   ]
+  },
+  {
+   "po_number": "PO-2026-1170",
+   "vendor_id": "V03",
+   "date": "2026-12-02",
+   "requester": "Dispatch",
+   "lines": [
+    {
+     "sku": "NUT-M10",
+     "desc": "Hex nut M10",
+     "qty": 3000,
+     "unit_price": 2.1,
+     "gst_pct": 18
+    }
+   ]
+  }
+ ],
+ "goods_receipts": [
+  {
+   "grn_number": "GRN-1001-001",
+   "po_number": "PO-2026-1001",
+   "date": "2026-05-28",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "BOX-CRT-L",
+     "qty_received": 40
+    },
+    {
+     "sku": "BOX-CRT-M",
+     "qty_received": 100
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1002-002",
+   "po_number": "PO-2026-1002",
+   "date": "2026-10-13",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "GRD-DSC",
+     "qty_received": 400
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1003-003",
+   "po_number": "PO-2026-1003",
+   "date": "2026-08-31",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "BOX-CRT-M",
+     "qty_received": 200
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1004-004",
+   "po_number": "PO-2026-1004",
+   "date": "2026-10-12",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "THN-01",
+     "qty_received": 400
+    },
+    {
+     "sku": "PNT-PU",
+     "qty_received": 10
+    },
+    {
+     "sku": "PNT-EPX",
+     "qty_received": 12
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1005-005",
+   "po_number": "PO-2026-1005",
+   "date": "2026-10-16",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "STL-ROD-12",
+     "qty_received": 20
+    },
+    {
+     "sku": "STL-PLT-6",
+     "qty_received": 50
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1006-006",
+   "po_number": "PO-2026-1006",
+   "date": "2026-11-11",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "GRD-DSC",
+     "qty_received": 100
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1007-007",
+   "po_number": "PO-2026-1007",
+   "date": "2026-06-08",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "BRG-6204",
+     "qty_received": 50
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1008-008",
+   "po_number": "PO-2026-1008",
+   "date": "2026-08-23",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "HDPE-GR",
+     "qty_received": 20
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1009-009",
+   "po_number": "PO-2026-1009",
+   "date": "2026-08-03",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "THN-01",
+     "qty_received": 400
+    },
+    {
+     "sku": "PNT-PU",
+     "qty_received": 12
+    },
+    {
+     "sku": "PNT-EPX",
+     "qty_received": 25
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1010-010",
+   "po_number": "PO-2026-1010",
+   "date": "2026-06-27",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "THN-01",
+     "qty_received": 100
+    },
+    {
+     "sku": "PNT-PU",
+     "qty_received": 6
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1011-011",
+   "po_number": "PO-2026-1011",
+   "date": "2026-07-02",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "GSK-RBR",
+     "qty_received": 80
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1012-012",
+   "po_number": "PO-2026-1012",
+   "date": "2026-10-23",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "BOX-CRT-L",
+     "qty_received": 50
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1013-013",
+   "po_number": "PO-2026-1013",
+   "date": "2026-10-31",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "BLT-M10",
+     "qty_received": 40
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1014-014",
+   "po_number": "PO-2026-1014",
+   "date": "2026-08-11",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "CST-HSG",
+     "qty_received": 12
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1015-015",
+   "po_number": "PO-2026-1015",
+   "date": "2026-09-06",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "CST-IMP",
+     "qty_received": 20
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1016-016",
+   "po_number": "PO-2026-1016",
+   "date": "2026-10-15",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "BRG-6305",
+     "qty_received": 12
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1017-017",
+   "po_number": "PO-2026-1017",
+   "date": "2026-06-26",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "BOX-CRT-L",
+     "qty_received": 40
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1018-018",
+   "po_number": "PO-2026-1018",
+   "date": "2026-07-10",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "BOX-CRT-M",
+     "qty_received": 20
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1019-019",
+   "po_number": "PO-2026-1019",
+   "date": "2026-06-16",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "CST-IMP",
+     "qty_received": 10
+    },
+    {
+     "sku": "CST-HSG",
+     "qty_received": 10
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1020-020",
+   "po_number": "PO-2026-1020",
+   "date": "2026-09-04",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "PLY-18",
+     "qty_received": 20
+    },
+    {
+     "sku": "PLT-WD",
+     "qty_received": 20
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1021-021",
+   "po_number": "PO-2026-1021",
+   "date": "2026-10-01",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "BLT-M10",
+     "qty_received": 400
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1022-022",
+   "po_number": "PO-2026-1022",
+   "date": "2026-07-25",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "HDPE-GR",
+     "qty_received": 50
+    },
+    {
+     "sku": "PVC-PIPE",
+     "qty_received": 50
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1023-023",
+   "po_number": "PO-2026-1023",
+   "date": "2026-09-13",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "BOX-CRT-M",
+     "qty_received": 80
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1024-024",
+   "po_number": "PO-2026-1024",
+   "date": "2026-05-25",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "STL-PLT-6",
+     "qty_received": 400
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1025-025",
+   "po_number": "PO-2026-1025",
+   "date": "2026-10-09",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "CST-HSG",
+     "qty_received": 25
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1026-026",
+   "po_number": "PO-2026-1026",
+   "date": "2026-08-30",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "PLY-18",
+     "qty_received": 10
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1027-027",
+   "po_number": "PO-2026-1027",
+   "date": "2026-09-24",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "PLY-18",
+     "qty_received": 25
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1028-028",
+   "po_number": "PO-2026-1028",
+   "date": "2026-11-15",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "STL-ROD-12",
+     "qty_received": 80
+    },
+    {
+     "sku": "STL-PLT-6",
+     "qty_received": 400
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1029-029",
+   "po_number": "PO-2026-1029",
+   "date": "2026-08-14",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "DRL-10",
+     "qty_received": 100
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1030-030",
+   "po_number": "PO-2026-1030",
+   "date": "2026-10-03",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "CBL-4SQ",
+     "qty_received": 40
+    },
+    {
+     "sku": "MCB-32A",
+     "qty_received": 10
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1031-031",
+   "po_number": "PO-2026-1031",
+   "date": "2026-08-21",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "BRG-6305",
+     "qty_received": 20
+    },
+    {
+     "sku": "BRG-6204",
+     "qty_received": 50
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1032-032",
+   "po_number": "PO-2026-1032",
+   "date": "2026-07-18",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "MSK-N95",
+     "qty_received": 200
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1033-033",
+   "po_number": "PO-2026-1033",
+   "date": "2026-10-26",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "CST-HSG",
+     "qty_received": 4
+    },
+    {
+     "sku": "CST-IMP",
+     "qty_received": 12
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1034-034",
+   "po_number": "PO-2026-1034",
+   "date": "2026-10-29",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "BOX-CRT-M",
+     "qty_received": 20
+    },
+    {
+     "sku": "BOX-CRT-L",
+     "qty_received": 100
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1035-035",
+   "po_number": "PO-2026-1035",
+   "date": "2026-05-22",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "STL-PLT-6",
+     "qty_received": 200
+    },
+    {
+     "sku": "STL-ROD-12",
+     "qty_received": 50
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1036-036",
+   "po_number": "PO-2026-1036",
+   "date": "2026-08-26",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "PLT-WD",
+     "qty_received": 20
+    },
+    {
+     "sku": "PLY-18",
+     "qty_received": 25
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1037-037",
+   "po_number": "PO-2026-1037",
+   "date": "2026-09-16",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "PNT-EPX",
+     "qty_received": 6
+    },
+    {
+     "sku": "THN-01",
+     "qty_received": 150
+    },
+    {
+     "sku": "PNT-PU",
+     "qty_received": 6
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1038-038",
+   "po_number": "PO-2026-1038",
+   "date": "2026-07-10",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "GLV-NIT",
+     "qty_received": 400
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1039-039",
+   "po_number": "PO-2026-1039",
+   "date": "2026-08-04",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "ORG-50",
+     "qty_received": 20
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1040-040",
+   "po_number": "PO-2026-1040",
+   "date": "2026-05-28",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "PNT-EPX",
+     "qty_received": 4
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1041-041",
+   "po_number": "PO-2026-1041",
+   "date": "2026-10-01",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "CBL-4SQ",
+     "qty_received": 150
+    },
+    {
+     "sku": "MCB-32A",
+     "qty_received": 6
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1042-042",
+   "po_number": "PO-2026-1042",
+   "date": "2026-08-06",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "DRL-10",
+     "qty_received": 80
+    },
+    {
+     "sku": "GRD-DSC",
+     "qty_received": 400
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1043-043",
+   "po_number": "PO-2026-1043",
+   "date": "2026-08-27",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "MCB-32A",
+     "qty_received": 6
+    },
+    {
+     "sku": "CBL-4SQ",
+     "qty_received": 200
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1044-044",
+   "po_number": "PO-2026-1044",
+   "date": "2026-07-14",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "MSK-N95",
+     "qty_received": 400
+    },
+    {
+     "sku": "GLV-NIT",
+     "qty_received": 20
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1045-045",
+   "po_number": "PO-2026-1045",
+   "date": "2026-09-10",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "GLV-NIT",
+     "qty_received": 40
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1046-046",
+   "po_number": "PO-2026-1046",
+   "date": "2026-10-28",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "STL-PLT-6",
+     "qty_received": 400
+    },
+    {
+     "sku": "STL-ROD-12",
+     "qty_received": 40
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1047-047",
+   "po_number": "PO-2026-1047",
+   "date": "2026-06-03",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "STL-PLT-6",
+     "qty_received": 80
+    },
+    {
+     "sku": "STL-ROD-12",
+     "qty_received": 150
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1048-048",
+   "po_number": "PO-2026-1048",
+   "date": "2026-10-23",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "MCB-32A",
+     "qty_received": 10
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1049-049",
+   "po_number": "PO-2026-1049",
+   "date": "2026-11-04",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "PLY-18",
+     "qty_received": 12
+    },
+    {
+     "sku": "PLT-WD",
+     "qty_received": 12
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1050-050",
+   "po_number": "PO-2026-1050",
+   "date": "2026-08-03",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "BLT-M10",
+     "qty_received": 40
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1051-051",
+   "po_number": "PO-2026-1051",
+   "date": "2026-05-29",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "PLT-WD",
+     "qty_received": 12
+    },
+    {
+     "sku": "PLY-18",
+     "qty_received": 6
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1052-052",
+   "po_number": "PO-2026-1052",
+   "date": "2026-06-13",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "CST-HSG",
+     "qty_received": 6
+    },
+    {
+     "sku": "CST-IMP",
+     "qty_received": 25
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1053-053",
+   "po_number": "PO-2026-1053",
+   "date": "2026-07-30",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "GSK-RBR",
+     "qty_received": 150
+    },
+    {
+     "sku": "ORG-50",
+     "qty_received": 40
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1054-054",
+   "po_number": "PO-2026-1054",
+   "date": "2026-11-01",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "PLY-18",
+     "qty_received": 20
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1055-055",
+   "po_number": "PO-2026-1055",
+   "date": "2026-05-26",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "NUT-M10",
+     "qty_received": 200
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1056-056",
+   "po_number": "PO-2026-1056",
+   "date": "2026-10-22",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "STL-PLT-6",
+     "qty_received": 150
+    },
+    {
+     "sku": "STL-ROD-12",
+     "qty_received": 200
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1057-057",
+   "po_number": "PO-2026-1057",
+   "date": "2026-09-08",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "BOX-CRT-M",
+     "qty_received": 200
+    },
+    {
+     "sku": "BOX-CRT-L",
+     "qty_received": 20
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1058-058",
+   "po_number": "PO-2026-1058",
+   "date": "2026-09-14",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "NUT-M10",
+     "qty_received": 200
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1059-059",
+   "po_number": "PO-2026-1059",
+   "date": "2026-11-19",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "BOX-CRT-M",
+     "qty_received": 20
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1060-060",
+   "po_number": "PO-2026-1060",
+   "date": "2026-09-23",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "STL-PLT-6",
+     "qty_received": 20
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1061-061",
+   "po_number": "PO-2026-1061",
+   "date": "2026-11-11",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "BRG-6204",
+     "qty_received": 200
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1062-062",
+   "po_number": "PO-2026-1062",
+   "date": "2026-11-16",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "PNT-PU",
+     "qty_received": 6
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1063-063",
+   "po_number": "PO-2026-1063",
+   "date": "2026-09-30",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "PNT-EPX",
+     "qty_received": 10
+    },
+    {
+     "sku": "PNT-PU",
+     "qty_received": 10
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1064-064",
+   "po_number": "PO-2026-1064",
+   "date": "2026-08-11",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "PLY-18",
+     "qty_received": 6
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1065-065",
+   "po_number": "PO-2026-1065",
+   "date": "2026-09-19",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "GRD-DSC",
+     "qty_received": 20
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1066-066",
+   "po_number": "PO-2026-1066",
+   "date": "2026-09-24",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "PVC-PIPE",
+     "qty_received": 40
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1067-067",
+   "po_number": "PO-2026-1067",
+   "date": "2026-07-23",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "HDPE-GR",
+     "qty_received": 100
+    },
+    {
+     "sku": "PVC-PIPE",
+     "qty_received": 20
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1068-068",
+   "po_number": "PO-2026-1068",
+   "date": "2026-09-23",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "STL-ROD-12",
+     "qty_received": 100
+    },
+    {
+     "sku": "STL-PLT-6",
+     "qty_received": 20
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1069-069",
+   "po_number": "PO-2026-1069",
+   "date": "2026-08-02",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "GLV-NIT",
+     "qty_received": 150
+    },
+    {
+     "sku": "MSK-N95",
+     "qty_received": 100
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1070-070",
+   "po_number": "PO-2026-1070",
+   "date": "2026-11-07",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "GRD-DSC",
+     "qty_received": 40
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1071-071",
+   "po_number": "PO-2026-1071",
+   "date": "2026-11-17",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "GRD-DSC",
+     "qty_received": 20
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1072-072",
+   "po_number": "PO-2026-1072",
+   "date": "2026-07-16",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "GLV-NIT",
+     "qty_received": 100
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1073-073",
+   "po_number": "PO-2026-1073",
+   "date": "2026-10-16",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "BRG-6305",
+     "qty_received": 4
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1074-074",
+   "po_number": "PO-2026-1074",
+   "date": "2026-07-04",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "CST-HSG",
+     "qty_received": 25
+    },
+    {
+     "sku": "CST-IMP",
+     "qty_received": 4
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1075-075",
+   "po_number": "PO-2026-1075",
+   "date": "2026-05-30",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "PLT-WD",
+     "qty_received": 10
+    },
+    {
+     "sku": "PLY-18",
+     "qty_received": 10
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1076-076",
+   "po_number": "PO-2026-1076",
+   "date": "2026-06-06",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "BRG-6305",
+     "qty_received": 6
+    },
+    {
+     "sku": "BRG-6204",
+     "qty_received": 80
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1077-077",
+   "po_number": "PO-2026-1077",
+   "date": "2026-06-13",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "BOX-CRT-M",
+     "qty_received": 50
+    },
+    {
+     "sku": "BOX-CRT-L",
+     "qty_received": 80
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1078-078",
+   "po_number": "PO-2026-1078",
+   "date": "2026-10-16",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "STL-PLT-6",
+     "qty_received": 80
+    },
+    {
+     "sku": "STL-ROD-12",
+     "qty_received": 80
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1079-079",
+   "po_number": "PO-2026-1079",
+   "date": "2026-09-12",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "MCB-32A",
+     "qty_received": 12
+    },
+    {
+     "sku": "CBL-4SQ",
+     "qty_received": 40
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1080-080",
+   "po_number": "PO-2026-1080",
+   "date": "2026-08-11",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "BRG-6305",
+     "qty_received": 25
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1081-081",
+   "po_number": "PO-2026-1081",
+   "date": "2026-08-24",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "MSK-N95",
+     "qty_received": 40
+    },
+    {
+     "sku": "GLV-NIT",
+     "qty_received": 100
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1082-082",
+   "po_number": "PO-2026-1082",
+   "date": "2026-08-06",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "DRL-10",
+     "qty_received": 200
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1083-083",
+   "po_number": "PO-2026-1083",
+   "date": "2026-10-22",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "PNT-EPX",
+     "qty_received": 4
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1084-084",
+   "po_number": "PO-2026-1084",
+   "date": "2026-07-26",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "BRG-6204",
+     "qty_received": 50
+    },
+    {
+     "sku": "BRG-6305",
+     "qty_received": 12
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1085-085",
+   "po_number": "PO-2026-1085",
+   "date": "2026-09-03",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "NUT-M10",
+     "qty_received": 100
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1086-086",
+   "po_number": "PO-2026-1086",
+   "date": "2026-07-26",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "DRL-10",
+     "qty_received": 80
+    },
+    {
+     "sku": "GRD-DSC",
+     "qty_received": 400
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1087-087",
+   "po_number": "PO-2026-1087",
+   "date": "2026-09-17",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "DRL-10",
+     "qty_received": 40
+    },
+    {
+     "sku": "GRD-DSC",
+     "qty_received": 100
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1088-088",
+   "po_number": "PO-2026-1088",
+   "date": "2026-11-10",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "MCB-32A",
+     "qty_received": 20
+    },
+    {
+     "sku": "CBL-4SQ",
+     "qty_received": 100
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1089-089",
+   "po_number": "PO-2026-1089",
+   "date": "2026-08-14",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "PNT-PU",
+     "qty_received": 25
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1090-090",
+   "po_number": "PO-2026-1090",
+   "date": "2026-09-05",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "PLY-18",
+     "qty_received": 25
+    },
+    {
+     "sku": "PLT-WD",
+     "qty_received": 20
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1091-091",
+   "po_number": "PO-2026-1091",
+   "date": "2026-07-17",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "BRG-6305",
+     "qty_received": 6
+    },
+    {
+     "sku": "BRG-6204",
+     "qty_received": 20
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1092-092",
+   "po_number": "PO-2026-1092",
+   "date": "2026-10-24",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "PLY-18",
+     "qty_received": 25
+    },
+    {
+     "sku": "PLT-WD",
+     "qty_received": 10
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1093-093",
+   "po_number": "PO-2026-1093",
+   "date": "2026-06-24",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "PNT-EPX",
+     "qty_received": 10
+    },
+    {
+     "sku": "THN-01",
+     "qty_received": 400
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1094-094",
+   "po_number": "PO-2026-1094",
+   "date": "2026-10-06",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "STL-ROD-12",
+     "qty_received": 50
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1095-095",
+   "po_number": "PO-2026-1095",
+   "date": "2026-05-27",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "STL-ROD-12",
+     "qty_received": 400
+    },
+    {
+     "sku": "STL-PLT-6",
+     "qty_received": 80
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1096-096",
+   "po_number": "PO-2026-1096",
+   "date": "2026-08-11",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "CBL-4SQ",
+     "qty_received": 200
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1097-097",
+   "po_number": "PO-2026-1097",
+   "date": "2026-10-20",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "BLT-M10",
+     "qty_received": 50
+    },
+    {
+     "sku": "NUT-M10",
+     "qty_received": 200
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1098-098",
+   "po_number": "PO-2026-1098",
+   "date": "2026-05-27",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "CST-HSG",
+     "qty_received": 12
+    },
+    {
+     "sku": "CST-IMP",
+     "qty_received": 12
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1099-099",
+   "po_number": "PO-2026-1099",
+   "date": "2026-07-09",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "MCB-32A",
+     "qty_received": 25
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1100-100",
+   "po_number": "PO-2026-1100",
+   "date": "2026-07-07",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "STL-PLT-6",
+     "qty_received": 40
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1101-101",
+   "po_number": "PO-2026-1101",
+   "date": "2026-11-22",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "PVC-PIPE",
+     "qty_received": 400
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1102-102",
+   "po_number": "PO-2026-1102",
+   "date": "2026-08-06",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "PNT-PU",
+     "qty_received": 12
+    },
+    {
+     "sku": "PNT-EPX",
+     "qty_received": 10
+    },
+    {
+     "sku": "THN-01",
+     "qty_received": 40
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1103-103",
+   "po_number": "PO-2026-1103",
+   "date": "2026-08-26",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "BOX-CRT-L",
+     "qty_received": 150
+    },
+    {
+     "sku": "BOX-CRT-M",
+     "qty_received": 20
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1104-104",
+   "po_number": "PO-2026-1104",
+   "date": "2026-07-12",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "DRL-10",
+     "qty_received": 100
+    },
+    {
+     "sku": "GRD-DSC",
+     "qty_received": 50
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1105-105",
+   "po_number": "PO-2026-1105",
+   "date": "2026-10-26",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "GLV-NIT",
+     "qty_received": 100
+    },
+    {
+     "sku": "MSK-N95",
+     "qty_received": 200
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1106-106",
+   "po_number": "PO-2026-1106",
+   "date": "2026-10-28",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "PLY-18",
+     "qty_received": 12
+    },
+    {
+     "sku": "PLT-WD",
+     "qty_received": 10
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1107-107",
+   "po_number": "PO-2026-1107",
+   "date": "2026-09-16",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "MSK-N95",
+     "qty_received": 400
+    },
+    {
+     "sku": "GLV-NIT",
+     "qty_received": 200
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1108-108",
+   "po_number": "PO-2026-1108",
+   "date": "2026-11-14",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "PVC-PIPE",
+     "qty_received": 40
+    },
+    {
+     "sku": "HDPE-GR",
+     "qty_received": 50
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1109-109",
+   "po_number": "PO-2026-1109",
+   "date": "2026-06-23",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "BOX-CRT-L",
+     "qty_received": 40
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1110-110",
+   "po_number": "PO-2026-1110",
+   "date": "2026-07-30",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "PNT-EPX",
+     "qty_received": 20
+    },
+    {
+     "sku": "PNT-PU",
+     "qty_received": 25
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1111-111",
+   "po_number": "PO-2026-1111",
+   "date": "2026-06-15",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "HDPE-GR",
+     "qty_received": 400
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1112-112",
+   "po_number": "PO-2026-1112",
+   "date": "2026-09-14",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "DRL-10",
+     "qty_received": 400
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1113-113",
+   "po_number": "PO-2026-1113",
+   "date": "2026-09-13",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "HDPE-GR",
+     "qty_received": 200
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1114-114",
+   "po_number": "PO-2026-1114",
+   "date": "2026-07-13",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "CST-HSG",
+     "qty_received": 20
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1115-115",
+   "po_number": "PO-2026-1115",
+   "date": "2026-11-12",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "STL-PLT-6",
+     "qty_received": 20
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1116-116",
+   "po_number": "PO-2026-1116",
+   "date": "2026-07-24",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "HDPE-GR",
+     "qty_received": 40
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1117-117",
+   "po_number": "PO-2026-1117",
+   "date": "2026-10-23",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "PLY-18",
+     "qty_received": 12
+    },
+    {
+     "sku": "PLT-WD",
+     "qty_received": 6
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1118-118",
+   "po_number": "PO-2026-1118",
+   "date": "2026-09-03",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "STL-ROD-12",
+     "qty_received": 80
+    },
+    {
+     "sku": "STL-PLT-6",
+     "qty_received": 200
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1119-119",
+   "po_number": "PO-2026-1119",
+   "date": "2026-10-15",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "DRL-10",
+     "qty_received": 80
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1120-120",
+   "po_number": "PO-2026-1120",
+   "date": "2026-07-13",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "PVC-PIPE",
+     "qty_received": 100
+    },
+    {
+     "sku": "HDPE-GR",
+     "qty_received": 80
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1121-121",
+   "po_number": "PO-2026-1121",
+   "date": "2026-06-28",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "STL-ROD-12",
+     "qty_received": 80
+    },
+    {
+     "sku": "STL-PLT-6",
+     "qty_received": 80
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1122-122",
+   "po_number": "PO-2026-1122",
+   "date": "2026-06-16",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "BOX-CRT-L",
+     "qty_received": 100
+    },
+    {
+     "sku": "BOX-CRT-M",
+     "qty_received": 100
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1123-123",
+   "po_number": "PO-2026-1123",
+   "date": "2026-06-08",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "PLY-18",
+     "qty_received": 10
+    },
+    {
+     "sku": "PLT-WD",
+     "qty_received": 4
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1124-124",
+   "po_number": "PO-2026-1124",
+   "date": "2026-06-14",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "GSK-RBR",
+     "qty_received": 400
+    },
+    {
+     "sku": "ORG-50",
+     "qty_received": 80
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1125-125",
+   "po_number": "PO-2026-1125",
+   "date": "2026-09-09",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "MCB-32A",
+     "qty_received": 12
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1126-126",
+   "po_number": "PO-2026-1126",
+   "date": "2026-09-25",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "ORG-50",
+     "qty_received": 100
+    },
+    {
+     "sku": "GSK-RBR",
+     "qty_received": 40
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1127-127",
+   "po_number": "PO-2026-1127",
+   "date": "2026-06-15",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "PNT-EPX",
+     "qty_received": 10
+    },
+    {
+     "sku": "THN-01",
+     "qty_received": 50
+    },
+    {
+     "sku": "PNT-PU",
+     "qty_received": 10
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1128-128",
+   "po_number": "PO-2026-1128",
+   "date": "2026-08-09",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "MCB-32A",
+     "qty_received": 12
+    },
+    {
+     "sku": "CBL-4SQ",
+     "qty_received": 400
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1129-129",
+   "po_number": "PO-2026-1129",
+   "date": "2026-07-26",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "BOX-CRT-L",
+     "qty_received": 20
+    },
+    {
+     "sku": "BOX-CRT-M",
+     "qty_received": 400
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1130-130",
+   "po_number": "PO-2026-1130",
+   "date": "2026-10-05",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "DRL-10",
+     "qty_received": 150
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1131-131",
+   "po_number": "PO-2026-1131",
+   "date": "2026-06-29",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "PLT-WD",
+     "qty_received": 4
+    },
+    {
+     "sku": "PLY-18",
+     "qty_received": 12
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1132-132",
+   "po_number": "PO-2026-1132",
+   "date": "2026-09-22",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "PLT-WD",
+     "qty_received": 12
+    },
+    {
+     "sku": "PLY-18",
+     "qty_received": 6
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1133-133",
+   "po_number": "PO-2026-1133",
+   "date": "2026-10-20",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "HDPE-GR",
+     "qty_received": 150
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1134-134",
+   "po_number": "PO-2026-1134",
+   "date": "2026-06-09",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "BOX-CRT-M",
+     "qty_received": 100
+    },
+    {
+     "sku": "BOX-CRT-L",
+     "qty_received": 20
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1135-135",
+   "po_number": "PO-2026-1135",
+   "date": "2026-09-27",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "BRG-6305",
+     "qty_received": 4
+    },
+    {
+     "sku": "BRG-6204",
+     "qty_received": 200
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1136-136",
+   "po_number": "PO-2026-1136",
+   "date": "2026-08-31",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "HDPE-GR",
+     "qty_received": 150
+    },
+    {
+     "sku": "PVC-PIPE",
+     "qty_received": 100
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1137-137",
+   "po_number": "PO-2026-1137",
+   "date": "2026-08-30",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "DRL-10",
+     "qty_received": 40
+    },
+    {
+     "sku": "GRD-DSC",
+     "qty_received": 80
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1138-138",
+   "po_number": "PO-2026-1138",
+   "date": "2026-10-16",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "CBL-4SQ",
+     "qty_received": 40
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1139-139",
+   "po_number": "PO-2026-1139",
+   "date": "2026-09-23",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "MCB-32A",
+     "qty_received": 4
+    },
+    {
+     "sku": "CBL-4SQ",
+     "qty_received": 100
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1140-140",
+   "po_number": "PO-2026-1140",
+   "date": "2026-06-01",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "STL-ROD-12",
+     "qty_received": 80
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1141-141",
+   "po_number": "PO-2026-1141",
+   "date": "2026-11-30",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "STL-ROD-12",
+     "qty_received": 400
+    },
+    {
+     "sku": "STL-PLT-6",
+     "qty_received": 400
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1142-142",
+   "po_number": "PO-2026-1142",
+   "date": "2026-11-29",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "BOX-CRT-M",
+     "qty_received": 400
+    },
+    {
+     "sku": "BOX-CRT-L",
+     "qty_received": 150
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1143-143",
+   "po_number": "PO-2026-1143",
+   "date": "2026-12-02",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "BOX-CRT-M",
+     "qty_received": 150
+    },
+    {
+     "sku": "BOX-CRT-L",
+     "qty_received": 150
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1144-144",
+   "po_number": "PO-2026-1144",
+   "date": "2026-11-28",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "NUT-M10",
+     "qty_received": 200
+    },
+    {
+     "sku": "BLT-M10",
+     "qty_received": 80
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1145-145",
+   "po_number": "PO-2026-1145",
+   "date": "2026-11-28",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "MCB-32A",
+     "qty_received": 20
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1146-146",
+   "po_number": "PO-2026-1146",
+   "date": "2026-11-30",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "MSK-N95",
+     "qty_received": 40
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1147-147",
+   "po_number": "PO-2026-1147",
+   "date": "2026-12-02",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "MSK-N95",
+     "qty_received": 100
+    },
+    {
+     "sku": "GLV-NIT",
+     "qty_received": 400
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1148-148",
+   "po_number": "PO-2026-1148",
+   "date": "2026-12-01",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "HDPE-GR",
+     "qty_received": 400
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1149-149",
+   "po_number": "PO-2026-1149",
+   "date": "2026-11-30",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "GRD-DSC",
+     "qty_received": 400
+    },
+    {
+     "sku": "DRL-10",
+     "qty_received": 80
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1150-150",
+   "po_number": "PO-2026-1150",
+   "date": "2026-12-03",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "DRL-10",
+     "qty_received": 150
+    },
+    {
+     "sku": "GRD-DSC",
+     "qty_received": 100
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1151-151",
+   "po_number": "PO-2026-1151",
+   "date": "2026-11-28",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "BRG-6204",
+     "qty_received": 150
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1152-152",
+   "po_number": "PO-2026-1152",
+   "date": "2026-12-01",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "ORG-50",
+     "qty_received": 400
+    },
+    {
+     "sku": "GSK-RBR",
+     "qty_received": 150
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1153-153",
+   "po_number": "PO-2026-1153",
+   "date": "2026-12-03",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "PLY-18",
+     "qty_received": 10
+    },
+    {
+     "sku": "PLT-WD",
+     "qty_received": 4
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1154-154",
+   "po_number": "PO-2026-1154",
+   "date": "2026-11-30",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "PLY-18",
+     "qty_received": 12
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1155-155",
+   "po_number": "PO-2026-1155",
+   "date": "2026-11-28",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "CST-HSG",
+     "qty_received": 12
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1156-156",
+   "po_number": "PO-2026-1156",
+   "date": "2026-12-03",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "THN-01",
+     "qty_received": 200
+    },
+    {
+     "sku": "PNT-EPX",
+     "qty_received": 4
+    },
+    {
+     "sku": "PNT-PU",
+     "qty_received": 6
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1157-157",
+   "po_number": "PO-2026-1157",
+   "date": "2026-11-30",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "BLT-M10",
+     "qty_received": 2000
+    },
+    {
+     "sku": "NUT-M10",
+     "qty_received": 2000
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1158-158",
+   "po_number": "PO-2026-1158",
+   "date": "2026-12-01",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "GSK-RBR",
+     "qty_received": 500
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1159-159",
+   "po_number": "PO-2026-1159",
+   "date": "2026-11-29",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "STL-ROD-12",
+     "qty_received": 340
+    },
+    {
+     "sku": "STL-PLT-6",
+     "qty_received": 250
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1160-160",
+   "po_number": "PO-2026-1160",
+   "date": "2026-12-02",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "HDPE-GR",
+     "qty_received": 275
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1161-161",
+   "po_number": "PO-2026-1161",
+   "date": "2026-11-28",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "BRG-6204",
+     "qty_received": 120
+    },
+    {
+     "sku": "BRG-6305",
+     "qty_received": 80
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1163-162",
+   "po_number": "PO-2026-1163",
+   "date": "2026-11-30",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "PNT-EPX",
+     "qty_received": 37
+    },
+    {
+     "sku": "PNT-PU",
+     "qty_received": 23
+    },
+    {
+     "sku": "THN-01",
+     "qty_received": 19
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1164-163",
+   "po_number": "PO-2026-1164",
+   "date": "2026-12-02",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "BOX-CRT-L",
+     "qty_received": 300
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1165-164",
+   "po_number": "PO-2026-1165",
+   "date": "2026-12-09",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "GLV-NIT",
+     "qty_received": 80
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1166-165",
+   "po_number": "PO-2026-1166",
+   "date": "2026-12-05",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "GRD-DSC",
+     "qty_received": 40
+    },
+    {
+     "sku": "DRL-10",
+     "qty_received": 40
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1167-166",
+   "po_number": "PO-2026-1167",
+   "date": "2026-12-08",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "PLT-WD",
+     "qty_received": 12
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1168-167",
+   "po_number": "PO-2026-1168",
+   "date": "2026-12-08",
+   "received_by": "Stores-A",
+   "lines": [
+    {
+     "sku": "PNT-EPX",
+     "qty_received": 41
+    },
+    {
+     "sku": "THN-01",
+     "qty_received": 27
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1169-168",
+   "po_number": "PO-2026-1169",
+   "date": "2026-12-07",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "BRG-6204",
+     "qty_received": 60
+    }
+   ]
+  },
+  {
+   "grn_number": "GRN-1170-169",
+   "po_number": "PO-2026-1170",
+   "date": "2026-12-09",
+   "received_by": "Stores-B",
+   "lines": [
+    {
+     "sku": "NUT-M10",
+     "qty_received": 3000
+    }
+   ]
+  }
+ ],
+ "payment_history": [
+  {
+   "vendor_id": "V02",
+   "invoice_no": "V02/2026/52900",
+   "po_number": "PO-2026-1001",
+   "amount": 5353.6,
+   "date": "2026-06-10",
+   "utr": "UTRTEST7607316151"
+  },
+  {
+   "vendor_id": "V08",
+   "invoice_no": "V08/2026/94001",
+   "po_number": "PO-2026-1002",
+   "amount": 17936.0,
+   "date": "2026-11-04",
+   "utr": "UTRTEST5299036698"
+  },
+  {
+   "vendor_id": "V02",
+   "invoice_no": "V02/2026/39802",
+   "po_number": "PO-2026-1003",
+   "amount": 6944.0,
+   "date": "2026-09-22",
+   "utr": "UTRTEST8337086350"
+  },
+  {
+   "vendor_id": "V07",
+   "invoice_no": "V07/2026/39303",
+   "po_number": "PO-2026-1004",
+   "amount": 73653.24,
+   "date": "2026-11-04",
+   "utr": "UTRTEST5910399254"
+  },
+  {
+   "vendor_id": "V01",
+   "invoice_no": "V01/2026/67304",
+   "po_number": "PO-2026-1005",
+   "amount": 5982.6,
+   "date": "2026-11-15",
+   "utr": "UTRTEST2175908867"
+  },
+  {
+   "vendor_id": "V08",
+   "invoice_no": "V08/2026/72205",
+   "po_number": "PO-2026-1006",
+   "amount": 4484.0,
+   "date": "2026-12-05",
+   "utr": "UTRTEST9557650606"
+  },
+  {
+   "vendor_id": "V09",
+   "invoice_no": "V09/2026/40306",
+   "po_number": "PO-2026-1007",
+   "amount": 9558.0,
+   "date": "2026-07-06",
+   "utr": "UTRTEST5409281424"
+  },
+  {
+   "vendor_id": "V06",
+   "invoice_no": "V06/2026/65807",
+   "po_number": "PO-2026-1008",
+   "amount": 2643.2,
+   "date": "2026-09-19",
+   "utr": "UTRTEST1821108895"
+  },
+  {
+   "vendor_id": "V07",
+   "invoice_no": "V07/2026/16708",
+   "po_number": "PO-2026-1009",
+   "amount": 80694.3,
+   "date": "2026-09-05",
+   "utr": "UTRTEST9603792102"
+  },
+  {
+   "vendor_id": "V07",
+   "invoice_no": "V07/2026/65009",
+   "po_number": "PO-2026-1010",
+   "amount": 18915.4,
+   "date": "2026-07-13",
+   "utr": "UTRTEST5954363941"
+  },
+  {
+   "vendor_id": "V10",
+   "invoice_no": "V10/2026/12610",
+   "po_number": "PO-2026-1011",
+   "amount": 2076.8,
+   "date": "2026-08-04",
+   "utr": "UTRTEST3090322421"
+  },
+  {
+   "vendor_id": "V02",
+   "invoice_no": "V02/2026/72511",
+   "po_number": "PO-2026-1012",
+   "amount": 2352.0,
+   "date": "2026-11-03",
+   "utr": "UTRTEST6090764893"
+  },
+  {
+   "vendor_id": "V03",
+   "invoice_no": "V03/2026/68412",
+   "po_number": "PO-2026-1013",
+   "amount": 302.08,
+   "date": "2026-11-13",
+   "utr": "UTRTEST3470704475"
+  },
+  {
+   "vendor_id": "V12",
+   "invoice_no": "V12/2026/46113",
+   "po_number": "PO-2026-1014",
+   "amount": 31718.4,
+   "date": "2026-09-03",
+   "utr": "UTRTEST1239449693"
+  },
+  {
+   "vendor_id": "V12",
+   "invoice_no": "V12/2026/34114",
+   "po_number": "PO-2026-1015",
+   "amount": 32568.0,
+   "date": "2026-10-02",
+   "utr": "UTRTEST8518677904"
+  },
+  {
+   "vendor_id": "V09",
+   "invoice_no": "V09/2026/11915",
+   "po_number": "PO-2026-1016",
+   "amount": 3370.08,
+   "date": "2026-11-17",
+   "utr": "UTRTEST8108229919"
+  },
+  {
+   "vendor_id": "V02",
+   "invoice_no": "V02/2026/59116",
+   "po_number": "PO-2026-1017",
+   "amount": 1881.6,
+   "date": "2026-07-20",
+   "utr": "UTRTEST9432311674"
+  },
+  {
+   "vendor_id": "V02",
+   "invoice_no": "V02/2026/21817",
+   "po_number": "PO-2026-1018",
+   "amount": 694.4,
+   "date": "2026-08-09",
+   "utr": "UTRTEST1908389422"
+  },
+  {
+   "vendor_id": "V12",
+   "invoice_no": "V12/2026/84018",
+   "po_number": "PO-2026-1019",
+   "amount": 42716.0,
+   "date": "2026-06-27",
+   "utr": "UTRTEST8864516839"
+  },
+  {
+   "vendor_id": "V11",
+   "invoice_no": "V11/2026/19919",
+   "po_number": "PO-2026-1020",
+   "amount": 57996.0,
+   "date": "2026-09-17",
+   "utr": "UTRTEST1159352783"
+  },
+  {
+   "vendor_id": "V03",
+   "invoice_no": "V03/2026/58120",
+   "po_number": "PO-2026-1021",
+   "amount": 3020.8,
+   "date": "2026-10-22",
+   "utr": "UTRTEST9253697892"
+  },
+  {
+   "vendor_id": "V06",
+   "invoice_no": "V06/2026/25521",
+   "po_number": "PO-2026-1022",
+   "amount": 12272.0,
+   "date": "2026-08-17",
+   "utr": "UTRTEST7666060133"
+  },
+  {
+   "vendor_id": "V02",
+   "invoice_no": "V02/2026/87022",
+   "po_number": "PO-2026-1023",
+   "amount": 2777.6,
+   "date": "2026-09-30",
+   "utr": "UTRTEST6879672912"
+  },
+  {
+   "vendor_id": "V01",
+   "invoice_no": "V01/2026/56423",
+   "po_number": "PO-2026-1024",
+   "amount": 34928.0,
+   "date": "2026-06-15",
+   "utr": "UTRTEST3896806881"
+  },
+  {
+   "vendor_id": "V12",
+   "invoice_no": "V12/2026/51024",
+   "po_number": "PO-2026-1025",
+   "amount": 66080.0,
+   "date": "2026-11-07",
+   "utr": "UTRTEST8330274042"
+  },
+  {
+   "vendor_id": "V11",
+   "invoice_no": "V11/2026/89425",
+   "po_number": "PO-2026-1026",
+   "amount": 21830.0,
+   "date": "2026-09-16",
+   "utr": "UTRTEST2033082070"
+  },
+  {
+   "vendor_id": "V11",
+   "invoice_no": "V11/2026/56326",
+   "po_number": "PO-2026-1027",
+   "amount": 54575.0,
+   "date": "2026-10-08",
+   "utr": "UTRTEST2761661605"
+  },
+  {
+   "vendor_id": "V01",
+   "invoice_no": "V01/2026/34927",
+   "po_number": "PO-2026-1028",
+   "amount": 41394.4,
+   "date": "2026-12-12",
+   "utr": "UTRTEST3767014216"
+  },
+  {
+   "vendor_id": "V08",
+   "invoice_no": "V08/2026/15228",
+   "po_number": "PO-2026-1029",
+   "amount": 17110.0,
+   "date": "2026-09-09",
+   "utr": "UTRTEST4758458721"
+  },
+  {
+   "vendor_id": "V04",
+   "invoice_no": "V04/2026/17729",
+   "po_number": "PO-2026-1030",
+   "amount": 6395.6,
+   "date": "2026-11-10",
+   "utr": "UTRTEST5369735246"
+  },
+  {
+   "vendor_id": "V09",
+   "invoice_no": "V09/2026/66730",
+   "po_number": "PO-2026-1031",
+   "amount": 15174.8,
+   "date": "2026-09-06",
+   "utr": "UTRTEST1496871122"
+  },
+  {
+   "vendor_id": "V05",
+   "invoice_no": "V05/2026/18331",
+   "po_number": "PO-2026-1032",
+   "amount": 10080.0,
+   "date": "2026-08-15",
+   "utr": "UTRTEST3025548605"
+  },
+  {
+   "vendor_id": "V12",
+   "invoice_no": "V12/2026/39232",
+   "po_number": "PO-2026-1033",
+   "amount": 30113.6,
+   "date": "2026-12-03",
+   "utr": "UTRTEST9085961740"
+  },
+  {
+   "vendor_id": "V02",
+   "invoice_no": "V02/2026/93633",
+   "po_number": "PO-2026-1034",
+   "amount": 5398.4,
+   "date": "2026-11-15",
+   "utr": "UTRTEST9670311311"
+  },
+  {
+   "vendor_id": "V01",
+   "invoice_no": "V01/2026/24034",
+   "po_number": "PO-2026-1035",
+   "amount": 21505.5,
+   "date": "2026-06-08",
+   "utr": "UTRTEST6422791415"
+  },
+  {
+   "vendor_id": "V11",
+   "invoice_no": "V11/2026/23335",
+   "po_number": "PO-2026-1036",
+   "amount": 68911.0,
+   "date": "2026-09-09",
+   "utr": "UTRTEST8844645718"
+  },
+  {
+   "vendor_id": "V07",
+   "invoice_no": "V07/2026/69836",
+   "po_number": "PO-2026-1037",
+   "amount": 29516.52,
+   "date": "2026-09-29",
+   "utr": "UTRTEST5221680820"
+  },
+  {
+   "vendor_id": "V05",
+   "invoice_no": "V05/2026/42437",
+   "po_number": "PO-2026-1038",
+   "amount": 8064.0,
+   "date": "2026-07-27",
+   "utr": "UTRTEST6275475553"
+  },
+  {
+   "vendor_id": "V10",
+   "invoice_no": "V10/2026/10138",
+   "po_number": "PO-2026-1039",
+   "amount": 224.2,
+   "date": "2026-08-29",
+   "utr": "UTRTEST1444799921"
+  },
+  {
+   "vendor_id": "V07",
+   "invoice_no": "V07/2026/46239",
+   "po_number": "PO-2026-1040",
+   "amount": 1836.08,
+   "date": "2026-06-29",
+   "utr": "UTRTEST6981677620"
+  },
+  {
+   "vendor_id": "V04",
+   "invoice_no": "V04/2026/96040",
+   "po_number": "PO-2026-1041",
+   "amount": 12460.8,
+   "date": "2026-10-30",
+   "utr": "UTRTEST9856504539"
+  },
+  {
+   "vendor_id": "V08",
+   "invoice_no": "V08/2026/50641",
+   "po_number": "PO-2026-1042",
+   "amount": 31624.0,
+   "date": "2026-08-24",
+   "utr": "UTRTEST8377429998"
+  },
+  {
+   "vendor_id": "V04",
+   "invoice_no": "V04/2026/12242",
+   "po_number": "PO-2026-1043",
+   "amount": 15882.8,
+   "date": "2026-09-20",
+   "utr": "UTRTEST9706110510"
+  },
+  {
+   "vendor_id": "V05",
+   "invoice_no": "V05/2026/12043",
+   "po_number": "PO-2026-1044",
+   "amount": 20563.2,
+   "date": "2026-08-08",
+   "utr": "UTRTEST3242867258"
+  },
+  {
+   "vendor_id": "V05",
+   "invoice_no": "V05/2026/38144",
+   "po_number": "PO-2026-1045",
+   "amount": 806.4,
+   "date": "2026-09-17",
+   "utr": "UTRTEST2006770416"
+  },
+  {
+   "vendor_id": "V01",
+   "invoice_no": "V01/2026/65745",
+   "po_number": "PO-2026-1046",
+   "amount": 38161.2,
+   "date": "2026-12-02",
+   "utr": "UTRTEST7114233449"
+  },
+  {
+   "vendor_id": "V01",
+   "invoice_no": "V01/2026/66646",
+   "po_number": "PO-2026-1047",
+   "amount": 19110.1,
+   "date": "2026-07-03",
+   "utr": "UTRTEST9520348462"
+  },
+  {
+   "vendor_id": "V04",
+   "invoice_no": "V04/2026/74747",
+   "po_number": "PO-2026-1048",
+   "amount": 3658.0,
+   "date": "2026-11-06",
+   "utr": "UTRTEST1796447266"
+  },
+  {
+   "vendor_id": "V11",
+   "invoice_no": "V11/2026/18648",
+   "po_number": "PO-2026-1049",
+   "amount": 34797.6,
+   "date": "2026-11-21",
+   "utr": "UTRTEST9446332141"
+  },
+  {
+   "vendor_id": "V03",
+   "invoice_no": "V03/2026/43349",
+   "po_number": "PO-2026-1050",
+   "amount": 302.08,
+   "date": "2026-08-20",
+   "utr": "UTRTEST3553448954"
+  },
+  {
+   "vendor_id": "V11",
+   "invoice_no": "V11/2026/76050",
+   "po_number": "PO-2026-1051",
+   "amount": 21699.6,
+   "date": "2026-06-20",
+   "utr": "UTRTEST4873623746"
+  },
+  {
+   "vendor_id": "V12",
+   "invoice_no": "V12/2026/25551",
+   "po_number": "PO-2026-1052",
+   "amount": 56569.2,
+   "date": "2026-07-05",
+   "utr": "UTRTEST4265963055"
+  },
+  {
+   "vendor_id": "V10",
+   "invoice_no": "V10/2026/48352",
+   "po_number": "PO-2026-1053",
+   "amount": 4342.4,
+   "date": "2026-08-19",
+   "utr": "UTRTEST6037448346"
+  },
+  {
+   "vendor_id": "V11",
+   "invoice_no": "V11/2026/71153",
+   "po_number": "PO-2026-1054",
+   "amount": 43660.0,
+   "date": "2026-11-11",
+   "utr": "UTRTEST9427147751"
+  },
+  {
+   "vendor_id": "V03",
+   "invoice_no": "V03/2026/83854",
+   "po_number": "PO-2026-1055",
+   "amount": 495.6,
+   "date": "2026-07-01",
+   "utr": "UTRTEST8354489566"
+  },
+  {
+   "vendor_id": "V01",
+   "invoice_no": "V01/2026/81355",
+   "po_number": "PO-2026-1056",
+   "amount": 29264.0,
+   "date": "2026-11-20",
+   "utr": "UTRTEST9970490248"
+  },
+  {
+   "vendor_id": "V02",
+   "invoice_no": "V02/2026/78256",
+   "po_number": "PO-2026-1057",
+   "amount": 7884.8,
+   "date": "2026-09-23",
+   "utr": "UTRTEST4092496044"
+  },
+  {
+   "vendor_id": "V03",
+   "invoice_no": "V03/2026/56357",
+   "po_number": "PO-2026-1058",
+   "amount": 495.6,
+   "date": "2026-09-23",
+   "utr": "UTRTEST2528018184"
+  },
+  {
+   "vendor_id": "V02",
+   "invoice_no": "V02/2026/98858",
+   "po_number": "PO-2026-1059",
+   "amount": 694.4,
+   "date": "2026-12-10",
+   "utr": "UTRTEST3219502573"
+  },
+  {
+   "vendor_id": "V01",
+   "invoice_no": "V01/2026/95959",
+   "po_number": "PO-2026-1060",
+   "amount": 1746.4,
+   "date": "2026-10-24",
+   "utr": "UTRTEST8245891015"
+  },
+  {
+   "vendor_id": "V09",
+   "invoice_no": "V09/2026/53160",
+   "po_number": "PO-2026-1061",
+   "amount": 38232.0,
+   "date": "2026-11-24",
+   "utr": "UTRTEST8841249061"
+  },
+  {
+   "vendor_id": "V07",
+   "invoice_no": "V07/2026/47861",
+   "po_number": "PO-2026-1062",
+   "amount": 3221.4,
+   "date": "2026-11-28",
+   "utr": "UTRTEST6225674478"
+  },
+  {
+   "vendor_id": "V07",
+   "invoice_no": "V07/2026/56862",
+   "po_number": "PO-2026-1063",
+   "amount": 9959.2,
+   "date": "2026-11-05",
+   "utr": "UTRTEST1330341744"
+  },
+  {
+   "vendor_id": "V11",
+   "invoice_no": "V11/2026/71363",
+   "po_number": "PO-2026-1064",
+   "amount": 13098.0,
+   "date": "2026-09-03",
+   "utr": "UTRTEST2967590844"
+  },
+  {
+   "vendor_id": "V08",
+   "invoice_no": "V08/2026/37364",
+   "po_number": "PO-2026-1065",
+   "amount": 896.8,
+   "date": "2026-10-02",
+   "utr": "UTRTEST8103273732"
+  },
+  {
+   "vendor_id": "V06",
+   "invoice_no": "V06/2026/50965",
+   "po_number": "PO-2026-1066",
+   "amount": 4531.2,
+   "date": "2026-10-26",
+   "utr": "UTRTEST6905532036"
+  },
+  {
+   "vendor_id": "V06",
+   "invoice_no": "V06/2026/59266",
+   "po_number": "PO-2026-1067",
+   "amount": 15481.6,
+   "date": "2026-08-06",
+   "utr": "UTRTEST1240087325"
+  },
+  {
+   "vendor_id": "V01",
+   "invoice_no": "V01/2026/89567",
+   "po_number": "PO-2026-1068",
+   "amount": 9829.4,
+   "date": "2026-10-17",
+   "utr": "UTRTEST9681838224"
+  },
+  {
+   "vendor_id": "V05",
+   "invoice_no": "V05/2026/70568",
+   "po_number": "PO-2026-1069",
+   "amount": 8064.0,
+   "date": "2026-08-14",
+   "utr": "UTRTEST9922287342"
+  },
+  {
+   "vendor_id": "V08",
+   "invoice_no": "V08/2026/56769",
+   "po_number": "PO-2026-1070",
+   "amount": 1793.6,
+   "date": "2026-11-19",
+   "utr": "UTRTEST2507386193"
+  },
+  {
+   "vendor_id": "V08",
+   "invoice_no": "V08/2026/24770",
+   "po_number": "PO-2026-1071",
+   "amount": 896.8,
+   "date": "2026-12-09",
+   "utr": "UTRTEST6758616030"
+  },
+  {
+   "vendor_id": "V05",
+   "invoice_no": "V05/2026/27071",
+   "po_number": "PO-2026-1072",
+   "amount": 2016.0,
+   "date": "2026-08-10",
+   "utr": "UTRTEST8472084903"
+  },
+  {
+   "vendor_id": "V09",
+   "invoice_no": "V09/2026/52172",
+   "po_number": "PO-2026-1073",
+   "amount": 1123.36,
+   "date": "2026-11-16",
+   "utr": "UTRTEST5799427269"
+  },
+  {
+   "vendor_id": "V12",
+   "invoice_no": "V12/2026/57173",
+   "po_number": "PO-2026-1074",
+   "amount": 72593.6,
+   "date": "2026-08-08",
+   "utr": "UTRTEST4603839404"
+  },
+  {
+   "vendor_id": "V11",
+   "invoice_no": "V11/2026/99974",
+   "po_number": "PO-2026-1075",
+   "amount": 28998.0,
+   "date": "2026-06-08",
+   "utr": "UTRTEST8551462040"
+  },
+  {
+   "vendor_id": "V09",
+   "invoice_no": "V09/2026/19075",
+   "po_number": "PO-2026-1076",
+   "amount": 16977.84,
+   "date": "2026-06-28",
+   "utr": "UTRTEST5940111290"
+  },
+  {
+   "vendor_id": "V02",
+   "invoice_no": "V02/2026/61476",
+   "po_number": "PO-2026-1077",
+   "amount": 5499.2,
+   "date": "2026-07-10",
+   "utr": "UTRTEST7757153837"
+  },
+  {
+   "vendor_id": "V01",
+   "invoice_no": "V01/2026/40077",
+   "po_number": "PO-2026-1078",
+   "amount": 13452.0,
+   "date": "2026-11-02",
+   "utr": "UTRTEST3649801087"
+  },
+  {
+   "vendor_id": "V04",
+   "invoice_no": "V04/2026/20578",
+   "po_number": "PO-2026-1079",
+   "amount": 7127.2,
+   "date": "2026-09-27",
+   "utr": "UTRTEST1768099287"
+  },
+  {
+   "vendor_id": "V09",
+   "invoice_no": "V09/2026/19879",
+   "po_number": "PO-2026-1080",
+   "amount": 7021.0,
+   "date": "2026-09-02",
+   "utr": "UTRTEST2339727223"
+  },
+  {
+   "vendor_id": "V05",
+   "invoice_no": "V05/2026/90980",
+   "po_number": "PO-2026-1081",
+   "amount": 4032.0,
+   "date": "2026-09-07",
+   "utr": "UTRTEST2746402093"
+  },
+  {
+   "vendor_id": "V08",
+   "invoice_no": "V08/2026/62381",
+   "po_number": "PO-2026-1082",
+   "amount": 34220.0,
+   "date": "2026-09-05",
+   "utr": "UTRTEST5620444735"
+  },
+  {
+   "vendor_id": "V07",
+   "invoice_no": "V07/2026/21782",
+   "po_number": "PO-2026-1083",
+   "amount": 1836.08,
+   "date": "2026-11-16",
+   "utr": "UTRTEST6463974825"
+  },
+  {
+   "vendor_id": "V09",
+   "invoice_no": "V09/2026/82883",
+   "po_number": "PO-2026-1084",
+   "amount": 12928.08,
+   "date": "2026-08-30",
+   "utr": "UTRTEST3272088436"
+  },
+  {
+   "vendor_id": "V03",
+   "invoice_no": "V03/2026/86284",
+   "po_number": "PO-2026-1085",
+   "amount": 247.8,
+   "date": "2026-09-17",
+   "utr": "UTRTEST7994656953"
+  },
+  {
+   "vendor_id": "V08",
+   "invoice_no": "V08/2026/35585",
+   "po_number": "PO-2026-1086",
+   "amount": 31624.0,
+   "date": "2026-08-05",
+   "utr": "UTRTEST9975342615"
+  },
+  {
+   "vendor_id": "V08",
+   "invoice_no": "V08/2026/83786",
+   "po_number": "PO-2026-1087",
+   "amount": 11328.0,
+   "date": "2026-10-12",
+   "utr": "UTRTEST3385740718"
+  },
+  {
+   "vendor_id": "V04",
+   "invoice_no": "V04/2026/63687",
+   "po_number": "PO-2026-1088",
+   "amount": 14160.0,
+   "date": "2026-11-27",
+   "utr": "UTRTEST7099114304"
+  },
+  {
+   "vendor_id": "V07",
+   "invoice_no": "V07/2026/26388",
+   "po_number": "PO-2026-1089",
+   "amount": 13422.5,
+   "date": "2026-09-11",
+   "utr": "UTRTEST8958850837"
+  },
+  {
+   "vendor_id": "V11",
+   "invoice_no": "V11/2026/60689",
+   "po_number": "PO-2026-1090",
+   "amount": 68911.0,
+   "date": "2026-10-06",
+   "utr": "UTRTEST3800158410"
+  },
+  {
+   "vendor_id": "V09",
+   "invoice_no": "V09/2026/27490",
+   "po_number": "PO-2026-1091",
+   "amount": 5508.24,
+   "date": "2026-08-03",
+   "utr": "UTRTEST8856014540"
+  },
+  {
+   "vendor_id": "V11",
+   "invoice_no": "V11/2026/16891",
+   "po_number": "PO-2026-1092",
+   "amount": 61743.0,
+   "date": "2026-11-21",
+   "utr": "UTRTEST7458699733"
+  },
+  {
+   "vendor_id": "V07",
+   "invoice_no": "V07/2026/53592",
+   "po_number": "PO-2026-1093",
+   "amount": 67366.2,
+   "date": "2026-07-07",
+   "utr": "UTRTEST5539066874"
+  },
+  {
+   "vendor_id": "V01",
+   "invoice_no": "V01/2026/39693",
+   "po_number": "PO-2026-1094",
+   "amount": 4041.5,
+   "date": "2026-10-27",
+   "utr": "UTRTEST3241015174"
+  },
+  {
+   "vendor_id": "V01",
+   "invoice_no": "V01/2026/64694",
+   "po_number": "PO-2026-1095",
+   "amount": 39317.6,
+   "date": "2026-06-07",
+   "utr": "UTRTEST1383103440"
+  },
+  {
+   "vendor_id": "V04",
+   "invoice_no": "V04/2026/99295",
+   "po_number": "PO-2026-1096",
+   "amount": 13688.0,
+   "date": "2026-09-12",
+   "utr": "UTRTEST6964616897"
+  },
+  {
+   "vendor_id": "V03",
+   "invoice_no": "V03/2026/38096",
+   "po_number": "PO-2026-1097",
+   "amount": 873.2,
+   "date": "2026-10-31",
+   "utr": "UTRTEST4297105215"
+  },
+  {
+   "vendor_id": "V12",
+   "invoice_no": "V12/2026/69697",
+   "po_number": "PO-2026-1098",
+   "amount": 51259.2,
+   "date": "2026-06-16",
+   "utr": "UTRTEST4304518172"
+  },
+  {
+   "vendor_id": "V04",
+   "invoice_no": "V04/2026/74298",
+   "po_number": "PO-2026-1099",
+   "amount": 9145.0,
+   "date": "2026-07-20",
+   "utr": "UTRTEST2237044081"
+  },
+  {
+   "vendor_id": "V01",
+   "invoice_no": "V01/2026/18199",
+   "po_number": "PO-2026-1100",
+   "amount": 3492.8,
+   "date": "2026-08-05",
+   "utr": "UTRTEST3094985100"
+  },
+  {
+   "vendor_id": "V06",
+   "invoice_no": "V06/2026/649100",
+   "po_number": "PO-2026-1101",
+   "amount": 45312.0,
+   "date": "2026-12-17",
+   "utr": "UTRTEST2771393359"
+  },
+  {
+   "vendor_id": "V07",
+   "invoice_no": "V07/2026/781101",
+   "po_number": "PO-2026-1102",
+   "amount": 17310.6,
+   "date": "2026-08-14",
+   "utr": "UTRTEST2348076367"
+  },
+  {
+   "vendor_id": "V02",
+   "invoice_no": "V02/2026/756102",
+   "po_number": "PO-2026-1103",
+   "amount": 7750.4,
+   "date": "2026-10-01",
+   "utr": "UTRTEST1365401352"
+  },
+  {
+   "vendor_id": "V08",
+   "invoice_no": "V08/2026/172103",
+   "po_number": "PO-2026-1104",
+   "amount": 19352.0,
+   "date": "2026-08-08",
+   "utr": "UTRTEST3219069187"
+  },
+  {
+   "vendor_id": "V05",
+   "invoice_no": "V05/2026/534104",
+   "po_number": "PO-2026-1105",
+   "amount": 12096.0,
+   "date": "2026-11-26",
+   "utr": "UTRTEST6192686058"
+  },
+  {
+   "vendor_id": "V11",
+   "invoice_no": "V11/2026/333105",
+   "po_number": "PO-2026-1106",
+   "amount": 33364.0,
+   "date": "2026-11-22",
+   "utr": "UTRTEST9115170796"
+  },
+  {
+   "vendor_id": "V05",
+   "invoice_no": "V05/2026/234106",
+   "po_number": "PO-2026-1107",
+   "amount": 24192.0,
+   "date": "2026-09-26",
+   "utr": "UTRTEST5566954269"
+  },
+  {
+   "vendor_id": "V06",
+   "invoice_no": "V06/2026/412107",
+   "po_number": "PO-2026-1108",
+   "amount": 11139.2,
+   "date": "2026-12-13",
+   "utr": "UTRTEST9767831502"
+  },
+  {
+   "vendor_id": "V02",
+   "invoice_no": "V02/2026/772108",
+   "po_number": "PO-2026-1109",
+   "amount": 1881.6,
+   "date": "2026-07-15",
+   "utr": "UTRTEST1996181437"
+  },
+  {
+   "vendor_id": "V07",
+   "invoice_no": "V07/2026/281109",
+   "po_number": "PO-2026-1110",
+   "amount": 22602.9,
+   "date": "2026-08-06",
+   "utr": "UTRTEST6864715343"
+  },
+  {
+   "vendor_id": "V06",
+   "invoice_no": "V06/2026/218110",
+   "po_number": "PO-2026-1111",
+   "amount": 52864.0,
+   "date": "2026-07-13",
+   "utr": "UTRTEST6970868572"
+  },
+  {
+   "vendor_id": "V08",
+   "invoice_no": "V08/2026/521111",
+   "po_number": "PO-2026-1112",
+   "amount": 68440.0,
+   "date": "2026-09-28",
+   "utr": "UTRTEST8230605170"
+  },
+  {
+   "vendor_id": "V06",
+   "invoice_no": "V06/2026/136112",
+   "po_number": "PO-2026-1113",
+   "amount": 26432.0,
+   "date": "2026-10-07",
+   "utr": "UTRTEST2742833737"
+  },
+  {
+   "vendor_id": "V12",
+   "invoice_no": "V12/2026/726113",
+   "po_number": "PO-2026-1114",
+   "amount": 52864.0,
+   "date": "2026-08-04",
+   "utr": "UTRTEST2493078452"
+  },
+  {
+   "vendor_id": "V01",
+   "invoice_no": "V01/2026/329114",
+   "po_number": "PO-2026-1115",
+   "amount": 1746.4,
+   "date": "2026-11-19",
+   "utr": "UTRTEST2350507009"
+  },
+  {
+   "vendor_id": "V06",
+   "invoice_no": "V06/2026/353115",
+   "po_number": "PO-2026-1116",
+   "amount": 5286.4,
+   "date": "2026-08-08",
+   "utr": "UTRTEST4861027241"
+  },
+  {
+   "vendor_id": "V11",
+   "invoice_no": "V11/2026/279116",
+   "po_number": "PO-2026-1117",
+   "amount": 30496.8,
+   "date": "2026-11-13",
+   "utr": "UTRTEST9431601450"
+  },
+  {
+   "vendor_id": "V01",
+   "invoice_no": "V01/2026/804117",
+   "po_number": "PO-2026-1118",
+   "amount": 23930.4,
+   "date": "2026-09-13",
+   "utr": "UTRTEST2116527075"
+  },
+  {
+   "vendor_id": "V08",
+   "invoice_no": "V08/2026/598118",
+   "po_number": "PO-2026-1119",
+   "amount": 13688.0,
+   "date": "2026-11-11",
+   "utr": "UTRTEST9598253280"
+  },
+  {
+   "vendor_id": "V06",
+   "invoice_no": "V06/2026/109119",
+   "po_number": "PO-2026-1120",
+   "amount": 21900.8,
+   "date": "2026-08-09",
+   "utr": "UTRTEST1853335992"
+  },
+  {
+   "vendor_id": "V01",
+   "invoice_no": "V01/2026/241120",
+   "po_number": "PO-2026-1121",
+   "amount": 13452.0,
+   "date": "2026-07-31",
+   "utr": "UTRTEST4956700588"
+  },
+  {
+   "vendor_id": "V02",
+   "invoice_no": "V02/2026/658121",
+   "po_number": "PO-2026-1122",
+   "amount": 8176.0,
+   "date": "2026-07-22",
+   "utr": "UTRTEST3791941080"
+  },
+  {
+   "vendor_id": "V11",
+   "invoice_no": "V11/2026/385122",
+   "po_number": "PO-2026-1123",
+   "amount": 24697.2,
+   "date": "2026-07-01",
+   "utr": "UTRTEST8894796979"
+  },
+  {
+   "vendor_id": "V10",
+   "invoice_no": "V10/2026/401123",
+   "po_number": "PO-2026-1124",
+   "amount": 11280.8,
+   "date": "2026-07-02",
+   "utr": "UTRTEST3346231908"
+  },
+  {
+   "vendor_id": "V04",
+   "invoice_no": "V04/2026/811124",
+   "po_number": "PO-2026-1125",
+   "amount": 4389.6,
+   "date": "2026-09-30",
+   "utr": "UTRTEST2044586696"
+  },
+  {
+   "vendor_id": "V10",
+   "invoice_no": "V10/2026/515125",
+   "po_number": "PO-2026-1126",
+   "amount": 2159.4,
+   "date": "2026-10-06",
+   "utr": "UTRTEST3308134214"
+  },
+  {
+   "vendor_id": "V07",
+   "invoice_no": "V07/2026/945126",
+   "po_number": "PO-2026-1127",
+   "amount": 17806.2,
+   "date": "2026-07-18",
+   "utr": "UTRTEST5556917882"
+  },
+  {
+   "vendor_id": "V04",
+   "invoice_no": "V04/2026/431127",
+   "po_number": "PO-2026-1128",
+   "amount": 31765.6,
+   "date": "2026-08-22",
+   "utr": "UTRTEST1630439084"
+  },
+  {
+   "vendor_id": "V02",
+   "invoice_no": "V02/2026/166128",
+   "po_number": "PO-2026-1129",
+   "amount": 14828.8,
+   "date": "2026-08-31",
+   "utr": "UTRTEST8911949349"
+  },
+  {
+   "vendor_id": "V08",
+   "invoice_no": "V08/2026/605129",
+   "po_number": "PO-2026-1130",
+   "amount": 25665.0,
+   "date": "2026-10-18",
+   "utr": "UTRTEST7495152903"
+  },
+  {
+   "vendor_id": "V11",
+   "invoice_no": "V11/2026/359130",
+   "po_number": "PO-2026-1131",
+   "amount": 29063.2,
+   "date": "2026-07-26",
+   "utr": "UTRTEST2282524524"
+  },
+  {
+   "vendor_id": "V11",
+   "invoice_no": "V11/2026/472131",
+   "po_number": "PO-2026-1132",
+   "amount": 21699.6,
+   "date": "2026-10-05",
+   "utr": "UTRTEST2873662043"
+  },
+  {
+   "vendor_id": "V06",
+   "invoice_no": "V06/2026/355132",
+   "po_number": "PO-2026-1133",
+   "amount": 19824.0,
+   "date": "2026-11-23",
+   "utr": "UTRTEST9560003274"
+  },
+  {
+   "vendor_id": "V02",
+   "invoice_no": "V02/2026/407133",
+   "po_number": "PO-2026-1134",
+   "amount": 4412.8,
+   "date": "2026-07-05",
+   "utr": "UTRTEST4289803005"
+  },
+  {
+   "vendor_id": "V09",
+   "invoice_no": "V09/2026/365134",
+   "po_number": "PO-2026-1135",
+   "amount": 39355.36,
+   "date": "2026-10-07",
+   "utr": "UTRTEST1413303821"
+  },
+  {
+   "vendor_id": "V06",
+   "invoice_no": "V06/2026/633135",
+   "po_number": "PO-2026-1136",
+   "amount": 31152.0,
+   "date": "2026-09-25",
+   "utr": "UTRTEST5326457561"
+  },
+  {
+   "vendor_id": "V08",
+   "invoice_no": "V08/2026/343136",
+   "po_number": "PO-2026-1137",
+   "amount": 10431.2,
+   "date": "2026-09-29",
+   "utr": "UTRTEST7532720162"
+  },
+  {
+   "vendor_id": "V04",
+   "invoice_no": "V04/2026/579137",
+   "po_number": "PO-2026-1138",
+   "amount": 2737.6,
+   "date": "2026-11-13",
+   "utr": "UTRTEST7411631609"
+  },
+  {
+   "vendor_id": "V04",
+   "invoice_no": "V04/2026/787138",
+   "po_number": "PO-2026-1139",
+   "amount": 8307.2,
+   "date": "2026-10-03",
+   "utr": "UTRTEST9112782863"
+  },
+  {
+   "vendor_id": "V01",
+   "invoice_no": "V01/2026/340139",
+   "po_number": "PO-2026-1140",
+   "amount": 6466.4,
+   "date": "2026-06-23",
+   "utr": "UTRTEST3946650634"
+  }
+ ]
+}

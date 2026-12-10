@@ -1,0 +1,19 @@
+TAX INVOICE
+Supplier       : Puri Paints & Coatings
+Supplier GSTIN : 21BRLGE1222C1Z6
+Invoice No     : PP/2026/6349
+Invoice Date   : 2026-12-02
+PO Reference   : PO-2026-1163
+Bill To        : Kalinga Components Pvt Ltd (fictional)
+
+SKU          | Description                  |    Qty |      Rate |  GST |      Amount
+PNT-EPX      | Epoxy primer (L)             |     37 |    389.00 |   18% |    14393.00
+PNT-PU       | PU topcoat (L)               |     23 |    455.00 |   18% |    10465.00
+THN-01       | Thinner (L)                  |     19 |    133.00 |   18% |     2527.00
+
+Sub-total      : 27385.00
+GST            : 4930.00
+TOTAL (INR)    : 32315.00
+
+Remit to       : A/c 12652064279287  IFSC TEST0611871
+Terms          : Net 45 days

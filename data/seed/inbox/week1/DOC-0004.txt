@@ -1,0 +1,18 @@
+TAX INVOICE
+Supplier       : Chilika Fasteners
+Supplier GSTIN : 21MPFEJ1074B1Z5
+Invoice No     : CF/2026/1730
+Invoice Date   : 2026-12-02
+PO Reference   : PO-2026-1144
+Bill To        : Kalinga Components Pvt Ltd (fictional)
+
+SKU          | Description                  |    Qty |      Rate |  GST |      Amount
+NUT-M10      | Hex nut M10                  |    200 |      2.10 |   18% |      420.00
+BLT-M10      | Hex bolt M10                 |     80 |      6.40 |   18% |      512.00
+
+Sub-total      : 932.00
+GST            : 167.76
+TOTAL (INR)    : 1099.76
+
+Remit to       : A/c 49909514547527  IFSC TEST0595492
+Terms          : Net 15 days

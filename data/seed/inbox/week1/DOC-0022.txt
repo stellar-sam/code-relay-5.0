@@ -1,0 +1,18 @@
+TAX INVOICE
+Supplier       : Lingaraj Bearings
+Supplier GSTIN : 21YUXBK1296F1Z8
+Invoice No     : LB/2026/8505
+Invoice Date   : 2026-12-03
+PO Reference   : PO-2026-1161
+Bill To        : Kalinga Components Pvt Ltd (fictional)
+
+SKU          | Description                  |    Qty |      Rate |  GST |      Amount
+BRG-6204     | Ball bearing 6204            |    120 |    162.00 |   18% |    19440.00
+BRG-6305     | Ball bearing 6305            |     80 |    238.00 |   18% |    19040.00
+
+Sub-total      : 38480.00
+GST            : 6926.40
+TOTAL (INR)    : 45406.40
+
+Remit to       : A/c 97026420606259  IFSC TEST0402856
+Terms          : Net 45 days

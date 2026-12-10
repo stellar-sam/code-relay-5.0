@@ -1,0 +1,17 @@
+TAX INVOICE
+Supplier       : Simlipal Timber Works
+Supplier GSTIN : 21PFVUS1370G1Z4
+Invoice No     : ST/2026/5214
+Invoice Date   : 2026-12-02
+PO Reference   : PO-2026-1154
+Bill To        : Kalinga Components Pvt Ltd (fictional)
+
+SKU          | Description                  |    Qty |      Rate |  GST |      Amount
+PLY-18       | Plywood 18mm (sheet)         |     12 |   1850.00 |   18% |    22200.00
+
+Sub-total      : 22200.00
+GST            : 3996.00
+TOTAL (INR)    : 26196.00
+
+Remit to       : A/c 98403297923207  IFSC TEST0337232
+Terms          : Net 15 days

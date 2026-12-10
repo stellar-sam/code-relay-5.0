@@ -1,0 +1,17 @@
+TAX INVOICE
+Supplier       : Daya Industrial Supplies
+Supplier GSTIN : 21SJQDU1148F1Z4
+Invoice No     : DI/2026/6711
+Invoice Date   : 2026-12-03
+PO Reference   : PO-2026-1146
+Bill To        : Kalinga Components Pvt Ltd (fictional)
+
+SKU          | Description                  |    Qty |      Rate |  GST |      Amount
+MSK-N95      | N95 mask                     |     40 |     45.00 |   12% |     1800.00
+
+Sub-total      : 1800.00
+GST            : 216.00
+TOTAL (INR)    : 2016.00
+
+Remit to       : A/c 06135895254814  IFSC TEST0819287
+Terms          : Net 30 days

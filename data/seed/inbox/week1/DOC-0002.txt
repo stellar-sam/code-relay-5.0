@@ -1,0 +1,18 @@
+TAX INVOICE
+Supplier       : Konark Packaging Co
+Supplier GSTIN : 21NFCEV1037H1Z2
+Invoice No     : KP/2026/9445
+Invoice Date   : 2026-12-04
+PO Reference   : PO-2026-1142
+Bill To        : Kalinga Components Pvt Ltd (fictional)
+
+SKU          | Description                  |    Qty |      Rate |  GST |      Amount
+BOX-CRT-M    | Corrugated carton M          |    400 |     31.00 |   12% |    12400.00
+BOX-CRT-L    | Corrugated carton L          |    150 |     42.00 |   12% |     6300.00
+
+Sub-total      : 18700.00
+GST            : 2244.00
+TOTAL (INR)    : 20944.00
+
+Remit to       : A/c 20033224538323  IFSC TEST0501838
+Terms          : Net 15 days
