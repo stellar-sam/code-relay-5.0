@@ -22,7 +22,7 @@
       }
     ],
     "skills": [
-      { "name": "three-way-match", "preload": true },
+      { "name": "three-way-match" },
       { "name": "vendor-comms" }
     ],
     "config": {

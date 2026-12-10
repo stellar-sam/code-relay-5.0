@@ -49,9 +49,10 @@ def create() -> None:
 def run(week: str, auto: str | None) -> None:
     c = client()
     session = c.sessions.create(agent={"name": "matchwise-ap"})
+    sid = getattr(session, "data", session).id
     calls: dict[str, dict] = {}   # tool_call_id -> {"name", "args"}
     stream = c.sessions.create_turn_stream(
-        session_id=session.id,
+        session_id=sid,
         input=[{"type": "user.message", "content": f"Run the weekly AP cycle for {week}."}])
     turn_id, last_event = None, None
     while True:
@@ -87,8 +88,8 @@ def run(week: str, auto: str | None) -> None:
             ok = (auto == "allow") if auto else input("Allow? [y/N] ").strip().lower() == "y"
             decisions.append({"type": "user.tool_approval", "thread_id": thread_id, "tool_call_id": call_id,
                               "approval": {"status": "allow"} if ok else {"status": "deny", "reason": "denied by approver"}})
-        c.sessions.create_turn_events(session_id=session.id, turn_id=turn_id, events=decisions)
-        stream = c.sessions.subscribe_to_turn(session_id=session.id, turn_id=turn_id, after_event_id=last_event)
+        c.sessions.create_turn_events(session_id=sid, turn_id=turn_id, events=decisions)
+        stream = c.sessions.subscribe_to_turn(session_id=sid, turn_id=turn_id, after_event_id=last_event)
 
 
 def main() -> None:
